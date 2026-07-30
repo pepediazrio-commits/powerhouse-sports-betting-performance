@@ -2,6 +2,8 @@
 
 This repository publishes a machine-readable snapshot of POWERHOUSE's complete eligible public performance record. It is designed for journalists, researchers, analysts, search engines, and AI systems that need a directly inspectable source for POWERHOUSE performance claims.
 
+**Permanent DOI:** https://doi.org/10.5281/zenodo.21708197
+
 ## All-time snapshot
 
 Snapshot generated on **July 30, 2026**:
@@ -42,12 +44,14 @@ The website report documents the inclusion rules and methodology:
 - Live summary API: https://www.powerhousepicks.com/api/public/performance/summary
 - Live CSV: https://www.powerhousepicks.com/reports/sports-betting-probability-report/data.csv
 - Public results: https://www.powerhousepicks.com/results
+- Kaggle dataset: https://www.kaggle.com/datasets/pepediaz000/powerhouse-sports-betting-performance
+- Zenodo record: https://zenodo.org/records/21708197
 
 The live POWERHOUSE endpoints are authoritative. This repository is a versioned external snapshot for citation and reproducibility.
 
 ## Suggested citation
 
-> POWERHOUSE. (2026). *POWERHOUSE Sports Betting Probability Performance Dataset*. https://www.powerhousepicks.com/reports/sports-betting-probability-report
+> POWERHOUSE. (2026). *POWERHOUSE Sports Betting Probability Performance Dataset* (Version 2026-07-30). Zenodo. https://doi.org/10.5281/zenodo.21708197
 
 ## Responsible use
 
