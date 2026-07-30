@@ -1,0 +1,21 @@
+{
+  "title": "POWERHOUSE Sports Betting Probability Performance",
+  "subtitle": "A public, timestamped aggregate record of 9,355 graded sports picks",
+  "description": "A machine-readable snapshot of POWERHOUSE's complete eligible public performance record, including wins, losses, pushes, decided-pick hit rate, sport-level results, and probability-band results.",
+  "id": "KAGGLE_USERNAME/powerhouse-sports-betting-performance",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "resources": [
+    {
+      "path": "data/powerhouse-picks-all-time.csv",
+      "description": "Aggregate performance by sport and probability band"
+    },
+    {
+      "path": "data/performance-summary.json",
+      "description": "Structured JSON performance snapshot"
+    }
+  ]
+}

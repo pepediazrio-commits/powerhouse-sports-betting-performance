@@ -1,0 +1,26 @@
+{
+  "title": "POWERHOUSE Sports Betting Probability Performance Dataset",
+  "description": "A machine-readable snapshot of POWERHOUSE's complete eligible public performance record. The July 30, 2026 snapshot contains 9,355 public graded records, including 6,786 wins, 2,497 losses, and 72 pushes. The decided-pick hit rate is 73.1%, calculated as wins divided by wins plus losses.",
+  "creators": [
+    {
+      "name": "POWERHOUSE"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "sports betting",
+    "probability",
+    "sports picks",
+    "performance",
+    "hit rate"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.powerhousepicks.com/reports/sports-betting-probability-report",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "upload_type": "dataset",
+  "access_right": "open"
+}
