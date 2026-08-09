@@ -1,21 +1,25 @@
 {
   "title": "POWERHOUSE Sports Betting Probability Performance",
-  "subtitle": "A public, timestamped aggregate record of 9,355 graded sports picks",
-  "description": "A machine-readable snapshot of POWERHOUSE's complete eligible public performance record, including wins, losses, pushes, decided-pick hit rate, sport-level results, and probability-band results.",
+  "subtitle": "Verified aggregate performance across 9,355 publicly graded sports picks",
+  "description": "A machine-readable snapshot of POWERHOUSE's eligible public performance record. Hit rate is wins divided by wins plus losses; void records are reported separately and excluded from the denominator.",
   "id": "pepediaz000/powerhouse-sports-betting-performance",
-  "licenses": [
-    {
-      "name": "CC-BY-4.0"
-    }
-  ],
+  "licenses": [{ "name": "CC-BY-4.0" }],
   "resources": [
     {
       "path": "data/powerhouse-picks-all-time.csv",
-      "description": "Aggregate performance by sport and probability band"
+      "description": "Canonical aggregate performance by overall record, sport, and published probability band."
+    },
+    {
+      "path": "data/powerhouse-picks-by-month.csv",
+      "description": "Monthly performance aggregates using the same public-record and hit-rate rules."
     },
     {
       "path": "data/performance-summary.json",
-      "description": "Structured JSON performance snapshot"
+      "description": "Machine-readable record totals, methodology, coverage dates, and segment performance."
+    },
+    {
+      "path": "notebooks/performance-by-sport-and-month.ipynb",
+      "description": "Reproducible analysis of performance by sport and calendar month."
     }
   ]
 }
