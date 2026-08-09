@@ -1,4 +1,4 @@
-"dimension","segment","wins","losses","pushes","graded_picks","win_rate_percent","period_start","period_end"
+"dimension","segment","wins","losses","voids","graded_picks","win_rate_percent","period_start","period_end"
 "overall","All sports","6786","2497","72","9355","73.1","2025-10-04T00:00:00.000Z","2026-07-30T11:45:41.120Z"
 "sport","NHL","2566","1014","3","3583","71.7","2025-10-04T00:00:00.000Z","2026-07-30T11:45:41.120Z"
 "sport","Soccer","1894","674","22","2590","73.8","2025-10-04T00:00:00.000Z","2026-07-30T11:45:41.120Z"

@@ -1,18 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite it using the metadata below."
+message: "If you use this dataset, please cite the permanent DOI below."
 title: "POWERHOUSE Sports Betting Probability Performance Dataset"
 type: dataset
 authors:
   - family-names: "POWERHOUSE"
-version: "2026-07-30"
-date-released: "2026-07-30"
-doi: "10.5281/zenodo.21708197"
-url: "https://www.powerhousepicks.com/reports/sports-betting-probability-report"
+version: "2026-08-06"
+date-released: "2026-08-06"
+doi: "10.5281/zenodo.21708196"
+url: "https://doi.org/10.5281/zenodo.21708196"
 repository-code: "https://github.com/pepediazrio-commits/powerhouse-sports-betting-performance"
 keywords:
   - sports betting
   - probability
-  - picks
+  - sports analytics
   - performance
   - hit rate
 license: CC-BY-4.0

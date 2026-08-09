@@ -4,7 +4,7 @@
   "periodEnd": "2026-07-30T11:45:41.120Z",
   "wins": 6786,
   "losses": 2497,
-  "pushes": 72,
+  "voids": 72,
   "graded": 9355,
   "winRate": 73.1,
   "sports": [
@@ -12,7 +12,7 @@
       "label": "NHL",
       "wins": 2566,
       "losses": 1014,
-      "pushes": 3,
+      "voids": 3,
       "graded": 3583,
       "winRate": 71.7
     },
@@ -20,7 +20,7 @@
       "label": "Soccer",
       "wins": 1894,
       "losses": 674,
-      "pushes": 22,
+      "voids": 22,
       "graded": 2590,
       "winRate": 73.8
     },
@@ -28,7 +28,7 @@
       "label": "NBA",
       "wins": 1579,
       "losses": 523,
-      "pushes": 0,
+      "voids": 0,
       "graded": 2102,
       "winRate": 75.1
     },
@@ -36,7 +36,7 @@
       "label": "MLB",
       "wins": 518,
       "losses": 197,
-      "pushes": 39,
+      "voids": 39,
       "graded": 754,
       "winRate": 72.4
     },
@@ -44,7 +44,7 @@
       "label": "UFC",
       "wins": 103,
       "losses": 38,
-      "pushes": 3,
+      "voids": 3,
       "graded": 144,
       "winRate": 73
     },
@@ -52,7 +52,7 @@
       "label": "Tennis",
       "wins": 56,
       "losses": 23,
-      "pushes": 5,
+      "voids": 5,
       "graded": 84,
       "winRate": 70.9
     },
@@ -60,7 +60,7 @@
       "label": "NFL",
       "wins": 55,
       "losses": 23,
-      "pushes": 0,
+      "voids": 0,
       "graded": 78,
       "winRate": 70.5
     },
@@ -68,7 +68,7 @@
       "label": "Golf",
       "wins": 15,
       "losses": 5,
-      "pushes": 0,
+      "voids": 0,
       "graded": 20,
       "winRate": 75
     }
@@ -78,7 +78,7 @@
       "label": "Below 60%",
       "wins": 901,
       "losses": 323,
-      "pushes": 5,
+      "voids": 5,
       "graded": 1229,
       "winRate": 73.6
     },
@@ -86,7 +86,7 @@
       "label": "60–69%",
       "wins": 620,
       "losses": 264,
-      "pushes": 22,
+      "voids": 22,
       "graded": 906,
       "winRate": 70.1
     },
@@ -94,7 +94,7 @@
       "label": "70–79%",
       "wins": 856,
       "losses": 306,
-      "pushes": 30,
+      "voids": 30,
       "graded": 1192,
       "winRate": 73.7
     },
@@ -102,7 +102,7 @@
       "label": "80–89%",
       "wins": 227,
       "losses": 60,
-      "pushes": 15,
+      "voids": 15,
       "graded": 302,
       "winRate": 79.1
     },
@@ -110,7 +110,7 @@
       "label": "90–100%",
       "wins": 8,
       "losses": 2,
-      "pushes": 0,
+      "voids": 0,
       "graded": 10,
       "winRate": 80
     }
