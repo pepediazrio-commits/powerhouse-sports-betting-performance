@@ -1,0 +1,837 @@
+season,league_date,club,league_opponent,league_venue,goals_for,goals_against,points,group,uefa_date,uefa_competition,uefa_opponent,calendar_days_since_uefa
+2022-23,2022-08-05,Arsenal,Crystal Palace,away,2,0,3,no_recent_uefa,,,,
+2022-23,2022-08-06,Chelsea,Everton,away,1,0,3,no_recent_uefa,,,,
+2022-23,2022-08-06,Liverpool,Fulham,away,2,2,1,no_recent_uefa,,,,
+2022-23,2022-08-06,Tottenham Hotspur,Southampton,home,4,1,3,no_recent_uefa,,,,
+2022-23,2022-08-07,Manchester City,West Ham United,away,2,0,3,no_recent_uefa,,,,
+2022-23,2022-08-07,Manchester United,Brighton & Hove Albion,home,1,2,0,no_recent_uefa,,,,
+2022-23,2022-08-07,West Ham United,Manchester City,home,0,2,0,no_recent_uefa,,,,
+2022-23,2022-08-13,Arsenal,Leicester City,home,4,2,3,no_recent_uefa,,,,
+2022-23,2022-08-13,Manchester City,AFC Bournemouth,home,4,0,3,no_recent_uefa,,,,
+2022-23,2022-08-13,Manchester United,Brentford,away,0,4,0,no_recent_uefa,,,,
+2022-23,2022-08-14,Chelsea,Tottenham Hotspur,home,2,2,1,no_recent_uefa,,,,
+2022-23,2022-08-14,Tottenham Hotspur,Chelsea,away,2,2,1,no_recent_uefa,,,,
+2022-23,2022-08-14,West Ham United,Nottingham Forest,away,0,1,0,no_recent_uefa,,,,
+2022-23,2022-08-15,Liverpool,Crystal Palace,home,1,1,1,no_recent_uefa,,,,
+2022-23,2022-08-20,Arsenal,AFC Bournemouth,away,3,0,3,no_recent_uefa,,,,
+2022-23,2022-08-20,Tottenham Hotspur,Wolverhampton Wanderers,home,1,0,3,no_recent_uefa,,,,
+2022-23,2022-08-21,Chelsea,Leeds United,away,0,3,0,no_recent_uefa,,,,
+2022-23,2022-08-21,Manchester City,Newcastle United,away,3,3,1,no_recent_uefa,,,,
+2022-23,2022-08-21,West Ham United,Brighton & Hove Albion,home,0,2,0,no_recent_uefa,,,,
+2022-23,2022-08-22,Liverpool,Manchester United,away,1,2,0,no_recent_uefa,,,,
+2022-23,2022-08-22,Manchester United,Liverpool,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-08-27,Arsenal,Fulham,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-08-27,Chelsea,Leicester City,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-08-27,Liverpool,AFC Bournemouth,home,9,0,3,no_recent_uefa,,,,
+2022-23,2022-08-27,Manchester City,Crystal Palace,home,4,2,3,no_recent_uefa,,,,
+2022-23,2022-08-27,Manchester United,Southampton,away,1,0,3,no_recent_uefa,,,,
+2022-23,2022-08-28,Tottenham Hotspur,Nottingham Forest,away,2,0,3,no_recent_uefa,,,,
+2022-23,2022-08-28,West Ham United,Aston Villa,away,1,0,3,no_recent_uefa,,,,
+2022-23,2022-08-30,Chelsea,Southampton,away,1,2,0,no_recent_uefa,,,,
+2022-23,2022-08-31,Arsenal,Aston Villa,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-08-31,Liverpool,Newcastle United,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-08-31,Manchester City,Nottingham Forest,home,6,0,3,no_recent_uefa,,,,
+2022-23,2022-08-31,Tottenham Hotspur,West Ham United,away,1,1,1,no_recent_uefa,,,,
+2022-23,2022-08-31,West Ham United,Tottenham Hotspur,home,1,1,1,no_recent_uefa,,,,
+2022-23,2022-09-01,Manchester United,Leicester City,away,1,0,3,no_recent_uefa,,,,
+2022-23,2022-09-03,Chelsea,West Ham United,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-09-03,Liverpool,Everton,away,0,0,1,no_recent_uefa,,,,
+2022-23,2022-09-03,Manchester City,Aston Villa,away,1,1,1,no_recent_uefa,,,,
+2022-23,2022-09-03,Tottenham Hotspur,Fulham,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-09-03,West Ham United,Chelsea,away,1,2,0,no_recent_uefa,,,,
+2022-23,2022-09-04,Arsenal,Manchester United,away,1,3,0,no_recent_uefa,,,,
+2022-23,2022-09-04,Manchester United,Arsenal,home,3,1,3,no_recent_uefa,,,,
+2022-23,2022-09-17,Manchester City,Wolverhampton Wanderers,away,3,0,3,home_europe,2022-09-14,Champions League,Borussia Dortmund,3
+2022-23,2022-09-17,Tottenham Hotspur,Leicester City,home,6,2,3,away_europe,2022-09-13,Champions League,Sporting CP,4
+2022-23,2022-09-18,Arsenal,Brentford,away,3,0,3,no_recent_uefa,,,,
+2022-23,2022-09-18,West Ham United,Everton,away,0,1,0,away_europe,2022-09-15,Conference League,Silkeborg IF,3
+2022-23,2022-10-01,Arsenal,Tottenham Hotspur,home,3,1,3,no_recent_uefa,,,,
+2022-23,2022-10-01,Chelsea,Crystal Palace,away,2,1,3,no_recent_uefa,,,,
+2022-23,2022-10-01,Liverpool,Brighton & Hove Albion,home,3,3,1,no_recent_uefa,,,,
+2022-23,2022-10-01,Tottenham Hotspur,Arsenal,away,1,3,0,no_recent_uefa,,,,
+2022-23,2022-10-01,West Ham United,Wolverhampton Wanderers,home,2,0,3,no_recent_uefa,,,,
+2022-23,2022-10-02,Manchester City,Manchester United,home,6,3,3,no_recent_uefa,,,,
+2022-23,2022-10-02,Manchester United,Manchester City,away,3,6,0,no_recent_uefa,,,,
+2022-23,2022-10-08,Chelsea,Wolverhampton Wanderers,home,3,0,3,home_europe,2022-10-05,Champions League,AC Milan,3
+2022-23,2022-10-08,Manchester City,Southampton,home,4,0,3,home_europe,2022-10-05,Champions League,FC København,3
+2022-23,2022-10-08,Tottenham Hotspur,Brighton & Hove Albion,away,1,0,3,away_europe,2022-10-04,Champions League,Eintracht Frankfurt,4
+2022-23,2022-10-09,Arsenal,Liverpool,home,3,2,3,home_europe,2022-10-06,Europa League,FK Bodø/Glimt,3
+2022-23,2022-10-09,Liverpool,Arsenal,away,2,3,0,no_recent_uefa,,,,
+2022-23,2022-10-09,Manchester United,Everton,away,2,1,3,away_europe,2022-10-06,Europa League,Omonia Nikosia,3
+2022-23,2022-10-09,West Ham United,Fulham,home,3,1,3,away_europe,2022-10-06,Conference League,RSC Anderlecht,3
+2022-23,2022-10-15,Tottenham Hotspur,Everton,home,2,0,3,home_europe,2022-10-12,Champions League,Eintracht Frankfurt,3
+2022-23,2022-10-16,Arsenal,Leeds United,away,1,0,3,away_europe,2022-10-13,Europa League,FK Bodø/Glimt,3
+2022-23,2022-10-16,Chelsea,Aston Villa,away,2,0,3,no_recent_uefa,,,,
+2022-23,2022-10-16,Liverpool,Manchester City,home,1,0,3,away_europe,2022-10-12,Champions League,Rangers,4
+2022-23,2022-10-16,Manchester City,Liverpool,away,0,1,0,no_recent_uefa,,,,
+2022-23,2022-10-16,Manchester United,Newcastle United,home,0,0,1,home_europe,2022-10-13,Europa League,Omonia Nikosia,3
+2022-23,2022-10-16,West Ham United,Southampton,away,1,1,1,home_europe,2022-10-13,Conference League,RSC Anderlecht,3
+2022-23,2022-10-19,Chelsea,Brentford,away,0,0,1,no_recent_uefa,,,,
+2022-23,2022-10-19,Liverpool,West Ham United,home,1,0,3,no_recent_uefa,,,,
+2022-23,2022-10-19,Manchester United,Tottenham Hotspur,home,2,0,3,no_recent_uefa,,,,
+2022-23,2022-10-19,Tottenham Hotspur,Manchester United,away,0,2,0,no_recent_uefa,,,,
+2022-23,2022-10-19,West Ham United,Liverpool,away,0,1,0,no_recent_uefa,,,,
+2022-23,2022-10-22,Chelsea,Manchester United,home,1,1,1,no_recent_uefa,,,,
+2022-23,2022-10-22,Liverpool,Nottingham Forest,away,0,1,0,no_recent_uefa,,,,
+2022-23,2022-10-22,Manchester City,Brighton & Hove Albion,home,3,1,3,no_recent_uefa,,,,
+2022-23,2022-10-22,Manchester United,Chelsea,away,1,1,1,no_recent_uefa,,,,
+2022-23,2022-10-23,Arsenal,Southampton,away,1,1,1,home_europe,2022-10-20,Europa League,PSV Eindhoven,3
+2022-23,2022-10-23,Tottenham Hotspur,Newcastle United,home,1,2,0,no_recent_uefa,,,,
+2022-23,2022-10-24,West Ham United,AFC Bournemouth,home,2,0,3,no_recent_uefa,,,,
+2022-23,2022-10-29,Chelsea,Brighton & Hove Albion,away,1,4,0,away_europe,2022-10-25,Champions League,RB Salzburg,4
+2022-23,2022-10-29,Liverpool,Leeds United,home,1,2,0,away_europe,2022-10-26,Champions League,AFC Ajax,3
+2022-23,2022-10-29,Manchester City,Leicester City,away,1,0,3,away_europe,2022-10-25,Champions League,Borussia Dortmund,4
+2022-23,2022-10-29,Tottenham Hotspur,AFC Bournemouth,away,3,2,3,home_europe,2022-10-26,Champions League,Sporting CP,3
+2022-23,2022-10-30,Arsenal,Nottingham Forest,home,5,0,3,away_europe,2022-10-27,Europa League,PSV Eindhoven,3
+2022-23,2022-10-30,Manchester United,West Ham United,home,1,0,3,home_europe,2022-10-27,Europa League,FC Sheriff,3
+2022-23,2022-10-30,West Ham United,Manchester United,away,0,1,0,home_europe,2022-10-27,Conference League,Silkeborg IF,3
+2022-23,2022-11-05,Manchester City,Fulham,home,2,1,3,home_europe,2022-11-02,Champions League,Sevilla,3
+2022-23,2022-11-06,Arsenal,Chelsea,away,1,0,3,home_europe,2022-11-03,Europa League,FC Zürich,3
+2022-23,2022-11-06,Chelsea,Arsenal,home,0,1,0,home_europe,2022-11-02,Champions League,Dinamo Zagreb,4
+2022-23,2022-11-06,Liverpool,Tottenham Hotspur,away,2,1,3,no_recent_uefa,,,,
+2022-23,2022-11-06,Manchester United,Aston Villa,away,1,3,0,away_europe,2022-11-03,Europa League,Real Sociedad,3
+2022-23,2022-11-06,Tottenham Hotspur,Liverpool,home,1,2,0,no_recent_uefa,,,,
+2022-23,2022-11-06,West Ham United,Crystal Palace,home,1,2,0,away_europe,2022-11-03,Conference League,FCSB,3
+2022-23,2022-11-12,Arsenal,Wolverhampton Wanderers,away,2,0,3,no_recent_uefa,,,,
+2022-23,2022-11-12,Chelsea,Newcastle United,away,0,1,0,no_recent_uefa,,,,
+2022-23,2022-11-12,Liverpool,Southampton,home,3,1,3,no_recent_uefa,,,,
+2022-23,2022-11-12,Manchester City,Brentford,home,1,2,0,no_recent_uefa,,,,
+2022-23,2022-11-12,Tottenham Hotspur,Leeds United,home,4,3,3,no_recent_uefa,,,,
+2022-23,2022-11-12,West Ham United,Leicester City,home,0,2,0,no_recent_uefa,,,,
+2022-23,2022-11-13,Manchester United,Fulham,away,2,1,3,no_recent_uefa,,,,
+2022-23,2022-12-26,Arsenal,West Ham United,home,3,1,3,no_recent_uefa,,,,
+2022-23,2022-12-26,Liverpool,Aston Villa,away,3,1,3,no_recent_uefa,,,,
+2022-23,2022-12-26,Tottenham Hotspur,Brentford,away,2,2,1,no_recent_uefa,,,,
+2022-23,2022-12-26,West Ham United,Arsenal,away,1,3,0,no_recent_uefa,,,,
+2022-23,2022-12-27,Chelsea,AFC Bournemouth,home,2,0,3,no_recent_uefa,,,,
+2022-23,2022-12-27,Manchester United,Nottingham Forest,home,3,0,3,no_recent_uefa,,,,
+2022-23,2022-12-28,Manchester City,Leeds United,away,3,1,3,no_recent_uefa,,,,
+2022-23,2022-12-30,Liverpool,Leicester City,home,2,1,3,no_recent_uefa,,,,
+2022-23,2022-12-30,West Ham United,Brentford,home,0,2,0,no_recent_uefa,,,,
+2022-23,2022-12-31,Arsenal,Brighton & Hove Albion,away,4,2,3,no_recent_uefa,,,,
+2022-23,2022-12-31,Manchester City,Everton,home,1,1,1,no_recent_uefa,,,,
+2022-23,2022-12-31,Manchester United,Wolverhampton Wanderers,away,1,0,3,no_recent_uefa,,,,
+2022-23,2023-01-01,Chelsea,Nottingham Forest,away,1,1,1,no_recent_uefa,,,,
+2022-23,2023-01-01,Tottenham Hotspur,Aston Villa,home,0,2,0,no_recent_uefa,,,,
+2022-23,2023-01-02,Liverpool,Brentford,away,1,3,0,no_recent_uefa,,,,
+2022-23,2023-01-03,Arsenal,Newcastle United,home,0,0,1,no_recent_uefa,,,,
+2022-23,2023-01-03,Manchester United,AFC Bournemouth,home,3,0,3,no_recent_uefa,,,,
+2022-23,2023-01-04,Tottenham Hotspur,Crystal Palace,away,4,0,3,no_recent_uefa,,,,
+2022-23,2023-01-04,West Ham United,Leeds United,away,2,2,1,no_recent_uefa,,,,
+2022-23,2023-01-05,Chelsea,Manchester City,home,0,1,0,no_recent_uefa,,,,
+2022-23,2023-01-05,Manchester City,Chelsea,away,1,0,3,no_recent_uefa,,,,
+2022-23,2023-01-12,Chelsea,Fulham,away,1,2,0,no_recent_uefa,,,,
+2022-23,2023-01-14,Liverpool,Brighton & Hove Albion,away,0,3,0,no_recent_uefa,,,,
+2022-23,2023-01-14,Manchester City,Manchester United,away,1,2,0,no_recent_uefa,,,,
+2022-23,2023-01-14,Manchester United,Manchester City,home,2,1,3,no_recent_uefa,,,,
+2022-23,2023-01-14,West Ham United,Wolverhampton Wanderers,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-01-15,Arsenal,Tottenham Hotspur,away,2,0,3,no_recent_uefa,,,,
+2022-23,2023-01-15,Chelsea,Crystal Palace,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-01-15,Tottenham Hotspur,Arsenal,home,0,2,0,no_recent_uefa,,,,
+2022-23,2023-01-18,Manchester United,Crystal Palace,away,1,1,1,no_recent_uefa,,,,
+2022-23,2023-01-19,Manchester City,Tottenham Hotspur,home,4,2,3,no_recent_uefa,,,,
+2022-23,2023-01-19,Tottenham Hotspur,Manchester City,away,2,4,0,no_recent_uefa,,,,
+2022-23,2023-01-21,Chelsea,Liverpool,away,0,0,1,no_recent_uefa,,,,
+2022-23,2023-01-21,Liverpool,Chelsea,home,0,0,1,no_recent_uefa,,,,
+2022-23,2023-01-21,West Ham United,Everton,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-01-22,Arsenal,Manchester United,home,3,2,3,no_recent_uefa,,,,
+2022-23,2023-01-22,Manchester City,Wolverhampton Wanderers,home,3,0,3,no_recent_uefa,,,,
+2022-23,2023-01-22,Manchester United,Arsenal,away,2,3,0,no_recent_uefa,,,,
+2022-23,2023-01-23,Tottenham Hotspur,Fulham,away,1,0,3,no_recent_uefa,,,,
+2022-23,2023-02-03,Chelsea,Fulham,home,0,0,1,no_recent_uefa,,,,
+2022-23,2023-02-04,Arsenal,Everton,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-02-04,Liverpool,Wolverhampton Wanderers,away,0,3,0,no_recent_uefa,,,,
+2022-23,2023-02-04,Manchester United,Crystal Palace,home,2,1,3,no_recent_uefa,,,,
+2022-23,2023-02-04,West Ham United,Newcastle United,away,1,1,1,no_recent_uefa,,,,
+2022-23,2023-02-05,Manchester City,Tottenham Hotspur,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-02-05,Tottenham Hotspur,Manchester City,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-02-08,Manchester United,Leeds United,home,2,2,1,no_recent_uefa,,,,
+2022-23,2023-02-11,Arsenal,Brentford,home,1,1,1,no_recent_uefa,,,,
+2022-23,2023-02-11,Chelsea,West Ham United,away,1,1,1,no_recent_uefa,,,,
+2022-23,2023-02-11,Tottenham Hotspur,Leicester City,away,1,4,0,no_recent_uefa,,,,
+2022-23,2023-02-11,West Ham United,Chelsea,home,1,1,1,no_recent_uefa,,,,
+2022-23,2023-02-12,Manchester City,Aston Villa,home,3,1,3,no_recent_uefa,,,,
+2022-23,2023-02-12,Manchester United,Leeds United,away,2,0,3,no_recent_uefa,,,,
+2022-23,2023-02-13,Liverpool,Everton,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-02-15,Arsenal,Manchester City,home,1,3,0,no_recent_uefa,,,,
+2022-23,2023-02-15,Manchester City,Arsenal,away,3,1,3,no_recent_uefa,,,,
+2022-23,2023-02-18,Arsenal,Aston Villa,away,4,2,3,no_recent_uefa,,,,
+2022-23,2023-02-18,Chelsea,Southampton,home,0,1,0,away_europe,2023-02-15,Champions League,Borussia Dortmund,3
+2022-23,2023-02-18,Liverpool,Newcastle United,away,2,0,3,no_recent_uefa,,,,
+2022-23,2023-02-18,Manchester City,Nottingham Forest,away,1,1,1,no_recent_uefa,,,,
+2022-23,2023-02-19,Manchester United,Leicester City,home,3,0,3,away_europe,2023-02-16,Europa League,FC Barcelona,3
+2022-23,2023-02-19,Tottenham Hotspur,West Ham United,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-02-19,West Ham United,Tottenham Hotspur,away,0,2,0,no_recent_uefa,,,,
+2022-23,2023-02-25,Arsenal,Leicester City,away,1,0,3,no_recent_uefa,,,,
+2022-23,2023-02-25,Liverpool,Crystal Palace,away,0,0,1,home_europe,2023-02-21,Champions League,Real Madrid,4
+2022-23,2023-02-25,Manchester City,AFC Bournemouth,away,4,1,3,away_europe,2023-02-22,Champions League,RB Leipzig,3
+2022-23,2023-02-25,West Ham United,Nottingham Forest,home,4,0,3,no_recent_uefa,,,,
+2022-23,2023-02-26,Chelsea,Tottenham Hotspur,away,0,2,0,no_recent_uefa,,,,
+2022-23,2023-02-26,Tottenham Hotspur,Chelsea,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-03-01,Arsenal,Everton,home,4,0,3,no_recent_uefa,,,,
+2022-23,2023-03-01,Liverpool,Wolverhampton Wanderers,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-03-04,Arsenal,AFC Bournemouth,home,3,2,3,no_recent_uefa,,,,
+2022-23,2023-03-04,Chelsea,Leeds United,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-03-04,Manchester City,Newcastle United,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-03-04,Tottenham Hotspur,Wolverhampton Wanderers,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-03-04,West Ham United,Brighton & Hove Albion,away,0,4,0,no_recent_uefa,,,,
+2022-23,2023-03-05,Liverpool,Manchester United,home,7,0,3,no_recent_uefa,,,,
+2022-23,2023-03-05,Manchester United,Liverpool,away,0,7,0,no_recent_uefa,,,,
+2022-23,2023-03-11,Chelsea,Leicester City,away,3,1,3,home_europe,2023-03-07,Champions League,Borussia Dortmund,4
+2022-23,2023-03-11,Liverpool,AFC Bournemouth,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-03-11,Manchester City,Crystal Palace,away,1,0,3,no_recent_uefa,,,,
+2022-23,2023-03-11,Tottenham Hotspur,Nottingham Forest,home,3,1,3,home_europe,2023-03-08,Champions League,AC Milan,3
+2022-23,2023-03-12,Arsenal,Fulham,away,3,0,3,away_europe,2023-03-09,Europa League,Sporting CP,3
+2022-23,2023-03-12,Manchester United,Southampton,home,0,0,1,home_europe,2023-03-09,Europa League,Real Betis,3
+2022-23,2023-03-12,West Ham United,Aston Villa,home,1,1,1,away_europe,2023-03-09,Conference League,AEK Larnaca,3
+2022-23,2023-03-18,Chelsea,Everton,home,2,2,1,no_recent_uefa,,,,
+2022-23,2023-03-18,Tottenham Hotspur,Southampton,away,3,3,1,no_recent_uefa,,,,
+2022-23,2023-03-19,Arsenal,Crystal Palace,home,4,1,3,home_europe,2023-03-16,Europa League,Sporting CP,3
+2022-23,2023-04-01,Arsenal,Leeds United,home,4,1,3,no_recent_uefa,,,,
+2022-23,2023-04-01,Chelsea,Aston Villa,home,0,2,0,no_recent_uefa,,,,
+2022-23,2023-04-01,Liverpool,Manchester City,away,1,4,0,no_recent_uefa,,,,
+2022-23,2023-04-01,Manchester City,Liverpool,home,4,1,3,no_recent_uefa,,,,
+2022-23,2023-04-02,Manchester United,Newcastle United,away,0,2,0,no_recent_uefa,,,,
+2022-23,2023-04-02,West Ham United,Southampton,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-04-03,Tottenham Hotspur,Everton,away,1,1,1,no_recent_uefa,,,,
+2022-23,2023-04-04,Chelsea,Liverpool,home,0,0,1,no_recent_uefa,,,,
+2022-23,2023-04-04,Liverpool,Chelsea,away,0,0,1,no_recent_uefa,,,,
+2022-23,2023-04-05,Manchester United,Brentford,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-04-05,West Ham United,Newcastle United,home,1,5,0,no_recent_uefa,,,,
+2022-23,2023-04-08,Chelsea,Wolverhampton Wanderers,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-04-08,Manchester City,Southampton,away,4,1,3,no_recent_uefa,,,,
+2022-23,2023-04-08,Manchester United,Everton,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-04-08,Tottenham Hotspur,Brighton & Hove Albion,home,2,1,3,no_recent_uefa,,,,
+2022-23,2023-04-08,West Ham United,Fulham,away,1,0,3,no_recent_uefa,,,,
+2022-23,2023-04-09,Arsenal,Liverpool,away,2,2,1,no_recent_uefa,,,,
+2022-23,2023-04-09,Liverpool,Arsenal,home,2,2,1,no_recent_uefa,,,,
+2022-23,2023-04-15,Chelsea,Brighton & Hove Albion,home,1,2,0,away_europe,2023-04-12,Champions League,Real Madrid,3
+2022-23,2023-04-15,Manchester City,Leicester City,home,3,1,3,home_europe,2023-04-11,Champions League,Bayern München,4
+2022-23,2023-04-15,Tottenham Hotspur,AFC Bournemouth,home,2,3,0,no_recent_uefa,,,,
+2022-23,2023-04-16,Arsenal,West Ham United,away,2,2,1,no_recent_uefa,,,,
+2022-23,2023-04-16,Manchester United,Nottingham Forest,away,2,0,3,home_europe,2023-04-13,Europa League,Sevilla,3
+2022-23,2023-04-16,West Ham United,Arsenal,home,2,2,1,away_europe,2023-04-13,Conference League,KAA Gent,3
+2022-23,2023-04-17,Liverpool,Leeds United,away,6,1,3,no_recent_uefa,,,,
+2022-23,2023-04-21,Arsenal,Southampton,home,3,3,1,no_recent_uefa,,,,
+2022-23,2023-04-22,Liverpool,Nottingham Forest,home,3,2,3,no_recent_uefa,,,,
+2022-23,2023-04-23,Tottenham Hotspur,Newcastle United,away,1,6,0,no_recent_uefa,,,,
+2022-23,2023-04-23,West Ham United,AFC Bournemouth,away,4,0,3,home_europe,2023-04-20,Conference League,KAA Gent,3
+2022-23,2023-04-26,Arsenal,Manchester City,away,1,4,0,no_recent_uefa,,,,
+2022-23,2023-04-26,Chelsea,Brentford,home,0,2,0,no_recent_uefa,,,,
+2022-23,2023-04-26,Liverpool,West Ham United,away,2,1,3,no_recent_uefa,,,,
+2022-23,2023-04-26,Manchester City,Arsenal,home,4,1,3,no_recent_uefa,,,,
+2022-23,2023-04-26,West Ham United,Liverpool,home,1,2,0,no_recent_uefa,,,,
+2022-23,2023-04-27,Manchester United,Tottenham Hotspur,away,2,2,1,no_recent_uefa,,,,
+2022-23,2023-04-27,Tottenham Hotspur,Manchester United,home,2,2,1,no_recent_uefa,,,,
+2022-23,2023-04-29,West Ham United,Crystal Palace,away,3,4,0,no_recent_uefa,,,,
+2022-23,2023-04-30,Liverpool,Tottenham Hotspur,home,4,3,3,no_recent_uefa,,,,
+2022-23,2023-04-30,Manchester City,Fulham,away,2,1,3,no_recent_uefa,,,,
+2022-23,2023-04-30,Manchester United,Aston Villa,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-04-30,Tottenham Hotspur,Liverpool,away,3,4,0,no_recent_uefa,,,,
+2022-23,2023-05-02,Arsenal,Chelsea,home,3,1,3,no_recent_uefa,,,,
+2022-23,2023-05-02,Chelsea,Arsenal,away,1,3,0,no_recent_uefa,,,,
+2022-23,2023-05-03,Liverpool,Fulham,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-05-03,Manchester City,West Ham United,home,3,0,3,no_recent_uefa,,,,
+2022-23,2023-05-03,West Ham United,Manchester City,away,0,3,0,no_recent_uefa,,,,
+2022-23,2023-05-04,Manchester United,Brighton & Hove Albion,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-05-06,Chelsea,AFC Bournemouth,away,3,1,3,no_recent_uefa,,,,
+2022-23,2023-05-06,Liverpool,Brentford,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-05-06,Manchester City,Leeds United,home,2,1,3,no_recent_uefa,,,,
+2022-23,2023-05-06,Tottenham Hotspur,Crystal Palace,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-05-07,Arsenal,Newcastle United,away,2,0,3,no_recent_uefa,,,,
+2022-23,2023-05-07,Manchester United,West Ham United,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-05-07,West Ham United,Manchester United,home,1,0,3,no_recent_uefa,,,,
+2022-23,2023-05-13,Chelsea,Nottingham Forest,home,2,2,1,no_recent_uefa,,,,
+2022-23,2023-05-13,Manchester United,Wolverhampton Wanderers,home,2,0,3,no_recent_uefa,,,,
+2022-23,2023-05-13,Tottenham Hotspur,Aston Villa,away,1,2,0,no_recent_uefa,,,,
+2022-23,2023-05-14,Arsenal,Brighton & Hove Albion,home,0,3,0,no_recent_uefa,,,,
+2022-23,2023-05-14,Manchester City,Everton,away,3,0,3,no_recent_uefa,,,,
+2022-23,2023-05-14,West Ham United,Brentford,away,0,2,0,home_europe,2023-05-11,Conference League,AZ Alkmaar,3
+2022-23,2023-05-15,Liverpool,Leicester City,away,3,0,3,no_recent_uefa,,,,
+2022-23,2023-05-20,Arsenal,Nottingham Forest,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-05-20,Liverpool,Aston Villa,home,1,1,1,no_recent_uefa,,,,
+2022-23,2023-05-20,Manchester United,AFC Bournemouth,away,1,0,3,no_recent_uefa,,,,
+2022-23,2023-05-20,Tottenham Hotspur,Brentford,home,1,3,0,no_recent_uefa,,,,
+2022-23,2023-05-21,Chelsea,Manchester City,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-05-21,Manchester City,Chelsea,home,1,0,3,home_europe,2023-05-17,Champions League,Real Madrid,4
+2022-23,2023-05-21,West Ham United,Leeds United,home,3,1,3,away_europe,2023-05-18,Conference League,AZ Alkmaar,3
+2022-23,2023-05-24,Manchester City,Brighton & Hove Albion,away,1,1,1,no_recent_uefa,,,,
+2022-23,2023-05-25,Chelsea,Manchester United,away,1,4,0,no_recent_uefa,,,,
+2022-23,2023-05-25,Manchester United,Chelsea,home,4,1,3,no_recent_uefa,,,,
+2022-23,2023-05-28,Arsenal,Wolverhampton Wanderers,home,5,0,3,no_recent_uefa,,,,
+2022-23,2023-05-28,Chelsea,Newcastle United,home,1,1,1,no_recent_uefa,,,,
+2022-23,2023-05-28,Liverpool,Southampton,away,4,4,1,no_recent_uefa,,,,
+2022-23,2023-05-28,Manchester City,Brentford,away,0,1,0,no_recent_uefa,,,,
+2022-23,2023-05-28,Manchester United,Fulham,home,2,1,3,no_recent_uefa,,,,
+2022-23,2023-05-28,Tottenham Hotspur,Leeds United,away,4,1,3,no_recent_uefa,,,,
+2022-23,2023-05-28,West Ham United,Leicester City,away,1,2,0,no_recent_uefa,,,,
+2023-24,2023-08-11,Manchester City,Burnley,away,3,0,3,no_recent_uefa,,,,
+2023-24,2023-08-12,Arsenal,Nottingham Forest,home,2,1,3,no_recent_uefa,,,,
+2023-24,2023-08-12,Aston Villa,Newcastle United,away,1,5,0,no_recent_uefa,,,,
+2023-24,2023-08-12,Brighton & Hove Albion,Luton Town,home,4,1,3,no_recent_uefa,,,,
+2023-24,2023-08-12,Newcastle United,Aston Villa,home,5,1,3,no_recent_uefa,,,,
+2023-24,2023-08-12,West Ham United,AFC Bournemouth,away,1,1,1,no_recent_uefa,,,,
+2023-24,2023-08-13,Liverpool,Chelsea,away,1,1,1,no_recent_uefa,,,,
+2023-24,2023-08-14,Manchester United,Wolverhampton Wanderers,home,1,0,3,no_recent_uefa,,,,
+2023-24,2023-08-19,Brighton & Hove Albion,Wolverhampton Wanderers,away,4,1,3,no_recent_uefa,,,,
+2023-24,2023-08-19,Liverpool,AFC Bournemouth,home,3,1,3,no_recent_uefa,,,,
+2023-24,2023-08-19,Manchester City,Newcastle United,home,1,0,3,no_recent_uefa,,,,
+2023-24,2023-08-19,Manchester United,Tottenham Hotspur,away,0,2,0,no_recent_uefa,,,,
+2023-24,2023-08-19,Newcastle United,Manchester City,away,0,1,0,no_recent_uefa,,,,
+2023-24,2023-08-20,Aston Villa,Everton,home,4,0,3,no_recent_uefa,,,,
+2023-24,2023-08-20,West Ham United,Chelsea,home,3,1,3,no_recent_uefa,,,,
+2023-24,2023-08-21,Arsenal,Crystal Palace,away,1,0,3,no_recent_uefa,,,,
+2023-24,2023-08-26,Arsenal,Fulham,home,2,2,1,no_recent_uefa,,,,
+2023-24,2023-08-26,Brighton & Hove Albion,West Ham United,home,1,3,0,no_recent_uefa,,,,
+2023-24,2023-08-26,Manchester United,Nottingham Forest,home,3,2,3,no_recent_uefa,,,,
+2023-24,2023-08-26,West Ham United,Brighton & Hove Albion,away,3,1,3,no_recent_uefa,,,,
+2023-24,2023-08-27,Aston Villa,Burnley,away,3,1,3,no_recent_uefa,,,,
+2023-24,2023-08-27,Liverpool,Newcastle United,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-08-27,Manchester City,Sheffield United,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-08-27,Newcastle United,Liverpool,home,1,2,0,no_recent_uefa,,,,
+2023-24,2023-09-01,West Ham United,Luton Town,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-09-02,Brighton & Hove Albion,Newcastle United,home,3,1,3,no_recent_uefa,,,,
+2023-24,2023-09-02,Manchester City,Fulham,home,5,1,3,no_recent_uefa,,,,
+2023-24,2023-09-02,Newcastle United,Brighton & Hove Albion,away,1,3,0,no_recent_uefa,,,,
+2023-24,2023-09-03,Arsenal,Manchester United,home,3,1,3,no_recent_uefa,,,,
+2023-24,2023-09-03,Aston Villa,Liverpool,away,0,3,0,no_recent_uefa,,,,
+2023-24,2023-09-03,Liverpool,Aston Villa,home,3,0,3,no_recent_uefa,,,,
+2023-24,2023-09-03,Manchester United,Arsenal,away,1,3,0,no_recent_uefa,,,,
+2023-24,2023-09-16,Aston Villa,Crystal Palace,home,3,1,3,no_recent_uefa,,,,
+2023-24,2023-09-16,Brighton & Hove Albion,Manchester United,away,3,1,3,no_recent_uefa,,,,
+2023-24,2023-09-16,Liverpool,Wolverhampton Wanderers,away,3,1,3,no_recent_uefa,,,,
+2023-24,2023-09-16,Manchester City,West Ham United,away,3,1,3,no_recent_uefa,,,,
+2023-24,2023-09-16,Manchester United,Brighton & Hove Albion,home,1,3,0,no_recent_uefa,,,,
+2023-24,2023-09-16,Newcastle United,Brentford,home,1,0,3,no_recent_uefa,,,,
+2023-24,2023-09-16,West Ham United,Manchester City,home,1,3,0,no_recent_uefa,,,,
+2023-24,2023-09-17,Arsenal,Everton,away,1,0,3,no_recent_uefa,,,,
+2023-24,2023-09-23,Manchester City,Nottingham Forest,home,2,0,3,home_europe,2023-09-19,Champions League,FK Crvena Zvezda,4
+2023-24,2023-09-23,Manchester United,Burnley,away,1,0,3,away_europe,2023-09-20,Champions League,FC Bayern München,3
+2023-24,2023-09-24,Arsenal,Tottenham Hotspur,home,2,2,1,home_europe,2023-09-20,Champions League,PSV,4
+2023-24,2023-09-24,Aston Villa,Chelsea,away,1,0,3,away_europe,2023-09-21,Conference League,Legia Warszawa,3
+2023-24,2023-09-24,Brighton & Hove Albion,AFC Bournemouth,home,3,1,3,home_europe,2023-09-21,Europa League,AEK Athen,3
+2023-24,2023-09-24,Liverpool,West Ham United,home,3,1,3,away_europe,2023-09-21,Europa League,LASK,3
+2023-24,2023-09-24,Newcastle United,Sheffield United,away,8,0,3,no_recent_uefa,,,,
+2023-24,2023-09-24,West Ham United,Liverpool,away,1,3,0,home_europe,2023-09-21,Europa League,TSC Bačka Topola,3
+2023-24,2023-09-30,Arsenal,AFC Bournemouth,away,4,0,3,no_recent_uefa,,,,
+2023-24,2023-09-30,Aston Villa,Brighton & Hove Albion,home,6,1,3,no_recent_uefa,,,,
+2023-24,2023-09-30,Brighton & Hove Albion,Aston Villa,away,1,6,0,no_recent_uefa,,,,
+2023-24,2023-09-30,Liverpool,Tottenham Hotspur,away,1,2,0,no_recent_uefa,,,,
+2023-24,2023-09-30,Manchester City,Wolverhampton Wanderers,away,1,2,0,no_recent_uefa,,,,
+2023-24,2023-09-30,Manchester United,Crystal Palace,home,0,1,0,no_recent_uefa,,,,
+2023-24,2023-09-30,Newcastle United,Burnley,home,2,0,3,no_recent_uefa,,,,
+2023-24,2023-09-30,West Ham United,Sheffield United,home,2,0,3,no_recent_uefa,,,,
+2023-24,2023-10-07,Manchester United,Brentford,home,2,1,3,home_europe,2023-10-03,Champions League,Galatasaray SK,4
+2023-24,2023-10-08,Arsenal,Manchester City,home,1,0,3,no_recent_uefa,,,,
+2023-24,2023-10-08,Aston Villa,Wolverhampton Wanderers,away,1,1,1,home_europe,2023-10-05,Conference League,Zrinjski Mostar,3
+2023-24,2023-10-08,Brighton & Hove Albion,Liverpool,home,2,2,1,away_europe,2023-10-05,Europa League,Olympique Marseille,3
+2023-24,2023-10-08,Liverpool,Brighton & Hove Albion,away,2,2,1,home_europe,2023-10-05,Europa League,Union Saint-Gilloise,3
+2023-24,2023-10-08,Manchester City,Arsenal,away,0,1,0,away_europe,2023-10-04,Champions League,RB Leipzig,4
+2023-24,2023-10-08,Newcastle United,West Ham United,away,2,2,1,home_europe,2023-10-04,Champions League,Paris Saint-Germain,4
+2023-24,2023-10-08,West Ham United,Newcastle United,home,2,2,1,away_europe,2023-10-05,Europa League,SC Freiburg,3
+2023-24,2023-10-21,Arsenal,Chelsea,away,2,2,1,no_recent_uefa,,,,
+2023-24,2023-10-21,Brighton & Hove Albion,Manchester City,away,1,2,0,no_recent_uefa,,,,
+2023-24,2023-10-21,Liverpool,Everton,home,2,0,3,no_recent_uefa,,,,
+2023-24,2023-10-21,Manchester City,Brighton & Hove Albion,home,2,1,3,no_recent_uefa,,,,
+2023-24,2023-10-21,Manchester United,Sheffield United,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-10-21,Newcastle United,Crystal Palace,home,4,0,3,no_recent_uefa,,,,
+2023-24,2023-10-22,Aston Villa,West Ham United,home,4,1,3,no_recent_uefa,,,,
+2023-24,2023-10-22,West Ham United,Aston Villa,away,1,4,0,no_recent_uefa,,,,
+2023-24,2023-10-28,Arsenal,Sheffield United,home,5,0,3,away_europe,2023-10-24,Champions League,Sevilla,4
+2023-24,2023-10-28,Newcastle United,Wolverhampton Wanderers,away,2,2,1,home_europe,2023-10-25,Champions League,Borussia Dortmund,3
+2023-24,2023-10-29,Aston Villa,Luton Town,home,3,1,3,away_europe,2023-10-26,Conference League,AZ Alkmaar,3
+2023-24,2023-10-29,Brighton & Hove Albion,Fulham,home,1,1,1,home_europe,2023-10-26,Europa League,AFC Ajax,3
+2023-24,2023-10-29,Liverpool,Nottingham Forest,home,3,0,3,home_europe,2023-10-26,Europa League,Toulouse,3
+2023-24,2023-10-29,Manchester City,Manchester United,away,3,0,3,away_europe,2023-10-25,Champions League,BSC Young Boys,4
+2023-24,2023-10-29,Manchester United,Manchester City,home,0,3,0,no_recent_uefa,,,,
+2023-24,2023-10-29,West Ham United,Everton,home,0,1,0,away_europe,2023-10-26,Europa League,Olympiakos Piraeus,3
+2023-24,2023-11-04,Arsenal,Newcastle United,away,0,1,0,no_recent_uefa,,,,
+2023-24,2023-11-04,Brighton & Hove Albion,Everton,away,1,1,1,no_recent_uefa,,,,
+2023-24,2023-11-04,Manchester City,AFC Bournemouth,home,6,1,3,no_recent_uefa,,,,
+2023-24,2023-11-04,Manchester United,Fulham,away,1,0,3,no_recent_uefa,,,,
+2023-24,2023-11-04,Newcastle United,Arsenal,home,1,0,3,no_recent_uefa,,,,
+2023-24,2023-11-04,West Ham United,Brentford,away,2,3,0,no_recent_uefa,,,,
+2023-24,2023-11-05,Aston Villa,Nottingham Forest,away,0,2,0,no_recent_uefa,,,,
+2023-24,2023-11-05,Liverpool,Luton Town,away,1,1,1,no_recent_uefa,,,,
+2023-24,2023-11-11,Arsenal,Burnley,home,3,1,3,home_europe,2023-11-08,Champions League,Sevilla,3
+2023-24,2023-11-11,Manchester United,Luton Town,home,1,0,3,away_europe,2023-11-08,Champions League,FC København,3
+2023-24,2023-11-11,Newcastle United,AFC Bournemouth,away,0,2,0,away_europe,2023-11-07,Champions League,Borussia Dortmund,4
+2023-24,2023-11-12,Aston Villa,Fulham,home,3,1,3,home_europe,2023-11-09,Conference League,AZ Alkmaar,3
+2023-24,2023-11-12,Brighton & Hove Albion,Sheffield United,home,1,1,1,away_europe,2023-11-09,Europa League,AFC Ajax,3
+2023-24,2023-11-12,Liverpool,Brentford,home,3,0,3,away_europe,2023-11-09,Europa League,Toulouse,3
+2023-24,2023-11-12,Manchester City,Chelsea,away,4,4,1,no_recent_uefa,,,,
+2023-24,2023-11-12,West Ham United,Nottingham Forest,home,3,2,3,home_europe,2023-11-09,Europa League,Olympiakos Piraeus,3
+2023-24,2023-11-25,Arsenal,Brentford,away,1,0,3,no_recent_uefa,,,,
+2023-24,2023-11-25,Brighton & Hove Albion,Nottingham Forest,away,3,2,3,no_recent_uefa,,,,
+2023-24,2023-11-25,Liverpool,Manchester City,away,1,1,1,no_recent_uefa,,,,
+2023-24,2023-11-25,Manchester City,Liverpool,home,1,1,1,no_recent_uefa,,,,
+2023-24,2023-11-25,Newcastle United,Chelsea,home,4,1,3,no_recent_uefa,,,,
+2023-24,2023-11-25,West Ham United,Burnley,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-11-26,Aston Villa,Tottenham Hotspur,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-11-26,Manchester United,Everton,away,3,0,3,no_recent_uefa,,,,
+2023-24,2023-12-02,Arsenal,Wolverhampton Wanderers,home,2,1,3,home_europe,2023-11-29,Champions League,Racing Club de Lens,3
+2023-24,2023-12-02,Manchester United,Newcastle United,away,0,1,0,away_europe,2023-11-29,Champions League,Galatasaray SK,3
+2023-24,2023-12-02,Newcastle United,Manchester United,home,1,0,3,away_europe,2023-11-28,Champions League,Paris Saint-Germain,4
+2023-24,2023-12-03,Aston Villa,AFC Bournemouth,away,2,2,1,home_europe,2023-11-30,Conference League,Legia Warszawa,3
+2023-24,2023-12-03,Brighton & Hove Albion,Chelsea,away,2,3,0,away_europe,2023-11-30,Europa League,AEK Athen,3
+2023-24,2023-12-03,Liverpool,Fulham,home,4,3,3,home_europe,2023-11-30,Europa League,LASK,3
+2023-24,2023-12-03,Manchester City,Tottenham Hotspur,home,3,3,1,no_recent_uefa,,,,
+2023-24,2023-12-03,West Ham United,Crystal Palace,home,1,1,1,away_europe,2023-11-30,Europa League,TSC Bačka Topola,3
+2023-24,2023-12-05,Arsenal,Luton Town,away,4,3,3,no_recent_uefa,,,,
+2023-24,2023-12-06,Aston Villa,Manchester City,home,1,0,3,no_recent_uefa,,,,
+2023-24,2023-12-06,Brighton & Hove Albion,Brentford,home,2,1,3,no_recent_uefa,,,,
+2023-24,2023-12-06,Liverpool,Sheffield United,away,2,0,3,no_recent_uefa,,,,
+2023-24,2023-12-06,Manchester City,Aston Villa,away,0,1,0,no_recent_uefa,,,,
+2023-24,2023-12-06,Manchester United,Chelsea,home,2,1,3,no_recent_uefa,,,,
+2023-24,2023-12-07,Newcastle United,Everton,away,0,3,0,no_recent_uefa,,,,
+2023-24,2023-12-07,West Ham United,Tottenham Hotspur,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-12-09,Arsenal,Aston Villa,away,0,1,0,no_recent_uefa,,,,
+2023-24,2023-12-09,Aston Villa,Arsenal,home,1,0,3,no_recent_uefa,,,,
+2023-24,2023-12-09,Brighton & Hove Albion,Burnley,home,1,1,1,no_recent_uefa,,,,
+2023-24,2023-12-09,Liverpool,Crystal Palace,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-12-09,Manchester United,AFC Bournemouth,home,0,3,0,no_recent_uefa,,,,
+2023-24,2023-12-10,Manchester City,Luton Town,away,2,1,3,no_recent_uefa,,,,
+2023-24,2023-12-10,Newcastle United,Tottenham Hotspur,away,1,4,0,no_recent_uefa,,,,
+2023-24,2023-12-10,West Ham United,Fulham,away,0,5,0,no_recent_uefa,,,,
+2023-24,2023-12-16,Manchester City,Crystal Palace,home,2,2,1,away_europe,2023-12-13,Champions League,FK Crvena Zvezda,3
+2023-24,2023-12-16,Newcastle United,Fulham,home,3,0,3,home_europe,2023-12-13,Champions League,AC Milan,3
+2023-24,2023-12-17,Arsenal,Brighton & Hove Albion,home,2,0,3,no_recent_uefa,,,,
+2023-24,2023-12-17,Aston Villa,Brentford,away,2,1,3,away_europe,2023-12-14,Conference League,Zrinjski Mostar,3
+2023-24,2023-12-17,Brighton & Hove Albion,Arsenal,away,0,2,0,home_europe,2023-12-14,Europa League,Olympique Marseille,3
+2023-24,2023-12-17,Liverpool,Manchester United,home,0,0,1,away_europe,2023-12-14,Europa League,Union Saint-Gilloise,3
+2023-24,2023-12-17,Manchester United,Liverpool,away,0,0,1,no_recent_uefa,,,,
+2023-24,2023-12-17,West Ham United,Wolverhampton Wanderers,home,3,0,3,home_europe,2023-12-14,Europa League,SC Freiburg,3
+2023-24,2023-12-21,Brighton & Hove Albion,Crystal Palace,away,1,1,1,no_recent_uefa,,,,
+2023-24,2023-12-22,Aston Villa,Sheffield United,home,1,1,1,no_recent_uefa,,,,
+2023-24,2023-12-23,Arsenal,Liverpool,away,1,1,1,no_recent_uefa,,,,
+2023-24,2023-12-23,Liverpool,Arsenal,home,1,1,1,no_recent_uefa,,,,
+2023-24,2023-12-23,Manchester United,West Ham United,away,0,2,0,no_recent_uefa,,,,
+2023-24,2023-12-23,Newcastle United,Luton Town,away,0,1,0,no_recent_uefa,,,,
+2023-24,2023-12-23,West Ham United,Manchester United,home,2,0,3,no_recent_uefa,,,,
+2023-24,2023-12-26,Aston Villa,Manchester United,away,2,3,0,no_recent_uefa,,,,
+2023-24,2023-12-26,Liverpool,Burnley,away,2,0,3,no_recent_uefa,,,,
+2023-24,2023-12-26,Manchester United,Aston Villa,home,3,2,3,no_recent_uefa,,,,
+2023-24,2023-12-26,Newcastle United,Nottingham Forest,home,1,3,0,no_recent_uefa,,,,
+2023-24,2023-12-27,Manchester City,Everton,away,3,1,3,no_recent_uefa,,,,
+2023-24,2023-12-28,Arsenal,West Ham United,home,0,2,0,no_recent_uefa,,,,
+2023-24,2023-12-28,Brighton & Hove Albion,Tottenham Hotspur,home,4,2,3,no_recent_uefa,,,,
+2023-24,2023-12-28,West Ham United,Arsenal,away,2,0,3,no_recent_uefa,,,,
+2023-24,2023-12-30,Aston Villa,Burnley,home,3,2,3,no_recent_uefa,,,,
+2023-24,2023-12-30,Manchester City,Sheffield United,home,2,0,3,no_recent_uefa,,,,
+2023-24,2023-12-30,Manchester United,Nottingham Forest,away,1,2,0,no_recent_uefa,,,,
+2023-24,2023-12-31,Arsenal,Fulham,away,1,2,0,no_recent_uefa,,,,
+2023-24,2024-01-01,Liverpool,Newcastle United,home,4,2,3,no_recent_uefa,,,,
+2023-24,2024-01-01,Newcastle United,Liverpool,away,2,4,0,no_recent_uefa,,,,
+2023-24,2024-01-02,Brighton & Hove Albion,West Ham United,away,0,0,1,no_recent_uefa,,,,
+2023-24,2024-01-02,West Ham United,Brighton & Hove Albion,home,0,0,1,no_recent_uefa,,,,
+2023-24,2024-01-13,Manchester City,Newcastle United,away,3,2,3,no_recent_uefa,,,,
+2023-24,2024-01-13,Newcastle United,Manchester City,home,2,3,0,no_recent_uefa,,,,
+2023-24,2024-01-14,Aston Villa,Everton,away,0,0,1,no_recent_uefa,,,,
+2023-24,2024-01-14,Manchester United,Tottenham Hotspur,home,2,2,1,no_recent_uefa,,,,
+2023-24,2024-01-20,Arsenal,Crystal Palace,home,5,0,3,no_recent_uefa,,,,
+2023-24,2024-01-21,Liverpool,AFC Bournemouth,away,4,0,3,no_recent_uefa,,,,
+2023-24,2024-01-21,West Ham United,Sheffield United,away,2,2,1,no_recent_uefa,,,,
+2023-24,2024-01-22,Brighton & Hove Albion,Wolverhampton Wanderers,home,0,0,1,no_recent_uefa,,,,
+2023-24,2024-01-30,Arsenal,Nottingham Forest,away,2,1,3,no_recent_uefa,,,,
+2023-24,2024-01-30,Aston Villa,Newcastle United,home,1,3,0,no_recent_uefa,,,,
+2023-24,2024-01-30,Brighton & Hove Albion,Luton Town,away,0,4,0,no_recent_uefa,,,,
+2023-24,2024-01-30,Newcastle United,Aston Villa,away,3,1,3,no_recent_uefa,,,,
+2023-24,2024-01-31,Liverpool,Chelsea,home,4,1,3,no_recent_uefa,,,,
+2023-24,2024-01-31,Manchester City,Burnley,home,3,1,3,no_recent_uefa,,,,
+2023-24,2024-02-01,Manchester United,Wolverhampton Wanderers,away,4,3,3,no_recent_uefa,,,,
+2023-24,2024-02-01,West Ham United,AFC Bournemouth,home,1,1,1,no_recent_uefa,,,,
+2023-24,2024-02-03,Aston Villa,Sheffield United,away,5,0,3,no_recent_uefa,,,,
+2023-24,2024-02-03,Brighton & Hove Albion,Crystal Palace,home,4,1,3,no_recent_uefa,,,,
+2023-24,2024-02-03,Newcastle United,Luton Town,home,4,4,1,no_recent_uefa,,,,
+2023-24,2024-02-04,Arsenal,Liverpool,home,3,1,3,no_recent_uefa,,,,
+2023-24,2024-02-04,Liverpool,Arsenal,away,1,3,0,no_recent_uefa,,,,
+2023-24,2024-02-04,Manchester United,West Ham United,home,3,0,3,no_recent_uefa,,,,
+2023-24,2024-02-04,West Ham United,Manchester United,away,0,3,0,no_recent_uefa,,,,
+2023-24,2024-02-05,Manchester City,Brentford,away,3,1,3,no_recent_uefa,,,,
+2023-24,2024-02-10,Brighton & Hove Albion,Tottenham Hotspur,away,1,2,0,no_recent_uefa,,,,
+2023-24,2024-02-10,Liverpool,Burnley,home,3,1,3,no_recent_uefa,,,,
+2023-24,2024-02-10,Manchester City,Everton,home,2,0,3,no_recent_uefa,,,,
+2023-24,2024-02-10,Newcastle United,Nottingham Forest,away,3,2,3,no_recent_uefa,,,,
+2023-24,2024-02-11,Arsenal,West Ham United,away,6,0,3,no_recent_uefa,,,,
+2023-24,2024-02-11,Aston Villa,Manchester United,home,1,2,0,no_recent_uefa,,,,
+2023-24,2024-02-11,Manchester United,Aston Villa,away,2,1,3,no_recent_uefa,,,,
+2023-24,2024-02-11,West Ham United,Arsenal,home,0,6,0,no_recent_uefa,,,,
+2023-24,2024-02-17,Arsenal,Burnley,away,5,0,3,no_recent_uefa,,,,
+2023-24,2024-02-17,Aston Villa,Fulham,away,2,1,3,no_recent_uefa,,,,
+2023-24,2024-02-17,Liverpool,Brentford,away,4,1,3,no_recent_uefa,,,,
+2023-24,2024-02-17,Manchester City,Chelsea,home,1,1,1,away_europe,2024-02-13,Champions League,FC København,4
+2023-24,2024-02-17,Newcastle United,AFC Bournemouth,home,2,2,1,no_recent_uefa,,,,
+2023-24,2024-02-17,West Ham United,Nottingham Forest,away,0,2,0,no_recent_uefa,,,,
+2023-24,2024-02-18,Brighton & Hove Albion,Sheffield United,away,5,0,3,no_recent_uefa,,,,
+2023-24,2024-02-18,Manchester United,Luton Town,away,2,1,3,no_recent_uefa,,,,
+2023-24,2024-02-20,Manchester City,Brentford,home,1,0,3,no_recent_uefa,,,,
+2023-24,2024-02-21,Liverpool,Luton Town,home,4,1,3,no_recent_uefa,,,,
+2023-24,2024-02-24,Arsenal,Newcastle United,home,4,1,3,away_europe,2024-02-21,Champions League,FC Porto,3
+2023-24,2024-02-24,Aston Villa,Nottingham Forest,home,4,2,3,no_recent_uefa,,,,
+2023-24,2024-02-24,Brighton & Hove Albion,Everton,home,1,1,1,no_recent_uefa,,,,
+2023-24,2024-02-24,Manchester City,AFC Bournemouth,away,1,0,3,no_recent_uefa,,,,
+2023-24,2024-02-24,Manchester United,Fulham,home,1,2,0,no_recent_uefa,,,,
+2023-24,2024-02-24,Newcastle United,Arsenal,away,1,4,0,no_recent_uefa,,,,
+2023-24,2024-02-26,West Ham United,Brentford,home,4,2,3,no_recent_uefa,,,,
+2023-24,2024-03-02,Aston Villa,Luton Town,away,3,2,3,no_recent_uefa,,,,
+2023-24,2024-03-02,Brighton & Hove Albion,Fulham,away,0,3,0,no_recent_uefa,,,,
+2023-24,2024-03-02,Liverpool,Nottingham Forest,away,1,0,3,no_recent_uefa,,,,
+2023-24,2024-03-02,Newcastle United,Wolverhampton Wanderers,home,3,0,3,no_recent_uefa,,,,
+2023-24,2024-03-02,West Ham United,Everton,away,3,1,3,no_recent_uefa,,,,
+2023-24,2024-03-03,Manchester City,Manchester United,home,3,1,3,no_recent_uefa,,,,
+2023-24,2024-03-03,Manchester United,Manchester City,away,1,3,0,no_recent_uefa,,,,
+2023-24,2024-03-04,Arsenal,Sheffield United,away,6,0,3,no_recent_uefa,,,,
+2023-24,2024-03-09,Arsenal,Brentford,home,2,1,3,no_recent_uefa,,,,
+2023-24,2024-03-09,Manchester United,Everton,home,2,0,3,no_recent_uefa,,,,
+2023-24,2024-03-10,Aston Villa,Tottenham Hotspur,home,0,4,0,away_europe,2024-03-07,Conference League,AFC Ajax,3
+2023-24,2024-03-10,Brighton & Hove Albion,Nottingham Forest,home,1,0,3,away_europe,2024-03-07,Europa League,AS Roma,3
+2023-24,2024-03-10,Liverpool,Manchester City,home,1,1,1,away_europe,2024-03-07,Europa League,AC Sparta Praha,3
+2023-24,2024-03-10,Manchester City,Liverpool,away,1,1,1,home_europe,2024-03-06,Champions League,FC København,4
+2023-24,2024-03-10,West Ham United,Burnley,home,2,2,1,away_europe,2024-03-07,Europa League,SC Freiburg,3
+2023-24,2024-03-11,Newcastle United,Chelsea,away,2,3,0,no_recent_uefa,,,,
+2023-24,2024-03-17,Aston Villa,West Ham United,away,1,1,1,home_europe,2024-03-14,Conference League,AFC Ajax,3
+2023-24,2024-03-17,West Ham United,Aston Villa,home,1,1,1,home_europe,2024-03-14,Europa League,SC Freiburg,3
+2023-24,2024-03-30,Aston Villa,Wolverhampton Wanderers,home,2,0,3,no_recent_uefa,,,,
+2023-24,2024-03-30,Manchester United,Brentford,away,1,1,1,no_recent_uefa,,,,
+2023-24,2024-03-30,Newcastle United,West Ham United,home,4,3,3,no_recent_uefa,,,,
+2023-24,2024-03-30,West Ham United,Newcastle United,away,3,4,0,no_recent_uefa,,,,
+2023-24,2024-03-31,Arsenal,Manchester City,away,0,0,1,no_recent_uefa,,,,
+2023-24,2024-03-31,Brighton & Hove Albion,Liverpool,away,1,2,0,no_recent_uefa,,,,
+2023-24,2024-03-31,Liverpool,Brighton & Hove Albion,home,2,1,3,no_recent_uefa,,,,
+2023-24,2024-03-31,Manchester City,Arsenal,home,0,0,1,no_recent_uefa,,,,
+2023-24,2024-04-02,Newcastle United,Everton,home,1,1,1,no_recent_uefa,,,,
+2023-24,2024-04-02,West Ham United,Tottenham Hotspur,home,1,1,1,no_recent_uefa,,,,
+2023-24,2024-04-03,Arsenal,Luton Town,home,2,0,3,no_recent_uefa,,,,
+2023-24,2024-04-03,Aston Villa,Manchester City,away,1,4,0,no_recent_uefa,,,,
+2023-24,2024-04-03,Brighton & Hove Albion,Brentford,away,0,0,1,no_recent_uefa,,,,
+2023-24,2024-04-03,Manchester City,Aston Villa,home,4,1,3,no_recent_uefa,,,,
+2023-24,2024-04-04,Liverpool,Sheffield United,home,3,1,3,no_recent_uefa,,,,
+2023-24,2024-04-04,Manchester United,Chelsea,away,3,4,0,no_recent_uefa,,,,
+2023-24,2024-04-06,Arsenal,Brighton & Hove Albion,away,3,0,3,no_recent_uefa,,,,
+2023-24,2024-04-06,Aston Villa,Brentford,home,3,3,1,no_recent_uefa,,,,
+2023-24,2024-04-06,Brighton & Hove Albion,Arsenal,home,0,3,0,no_recent_uefa,,,,
+2023-24,2024-04-06,Manchester City,Crystal Palace,away,4,2,3,no_recent_uefa,,,,
+2023-24,2024-04-06,Newcastle United,Fulham,away,1,0,3,no_recent_uefa,,,,
+2023-24,2024-04-06,West Ham United,Wolverhampton Wanderers,away,2,1,3,no_recent_uefa,,,,
+2023-24,2024-04-07,Liverpool,Manchester United,away,2,2,1,no_recent_uefa,,,,
+2023-24,2024-04-07,Manchester United,Liverpool,home,2,2,1,no_recent_uefa,,,,
+2023-24,2024-04-13,Brighton & Hove Albion,Burnley,away,1,1,1,no_recent_uefa,,,,
+2023-24,2024-04-13,Manchester City,Luton Town,home,5,1,3,away_europe,2024-04-09,Champions League,Real Madrid CF,4
+2023-24,2024-04-13,Manchester United,AFC Bournemouth,away,2,2,1,no_recent_uefa,,,,
+2023-24,2024-04-13,Newcastle United,Tottenham Hotspur,home,4,0,3,no_recent_uefa,,,,
+2023-24,2024-04-14,Arsenal,Aston Villa,home,0,2,0,no_recent_uefa,,,,
+2023-24,2024-04-14,Aston Villa,Arsenal,away,2,0,3,home_europe,2024-04-11,Conference League,Lille OSC,3
+2023-24,2024-04-14,Liverpool,Crystal Palace,home,0,1,0,home_europe,2024-04-11,Europa League,Atalanta,3
+2023-24,2024-04-14,West Ham United,Fulham,home,0,2,0,away_europe,2024-04-11,Europa League,Bayer Leverkusen,3
+2023-24,2024-04-20,Arsenal,Wolverhampton Wanderers,away,2,0,3,away_europe,2024-04-17,Champions League,FC Bayern München,3
+2023-24,2024-04-21,Aston Villa,AFC Bournemouth,home,3,1,3,away_europe,2024-04-18,Conference League,Lille OSC,3
+2023-24,2024-04-21,Liverpool,Fulham,away,3,1,3,away_europe,2024-04-18,Europa League,Atalanta,3
+2023-24,2024-04-21,West Ham United,Crystal Palace,away,2,5,0,home_europe,2024-04-18,Europa League,Bayer Leverkusen,3
+2023-24,2024-04-23,Arsenal,Chelsea,home,5,0,3,no_recent_uefa,,,,
+2023-24,2024-04-24,Liverpool,Everton,away,0,2,0,no_recent_uefa,,,,
+2023-24,2024-04-24,Manchester United,Sheffield United,home,4,2,3,no_recent_uefa,,,,
+2023-24,2024-04-24,Newcastle United,Crystal Palace,away,0,2,0,no_recent_uefa,,,,
+2023-24,2024-04-25,Brighton & Hove Albion,Manchester City,home,0,4,0,no_recent_uefa,,,,
+2023-24,2024-04-25,Manchester City,Brighton & Hove Albion,away,4,0,3,no_recent_uefa,,,,
+2023-24,2024-04-27,Aston Villa,Chelsea,home,2,2,1,no_recent_uefa,,,,
+2023-24,2024-04-27,Liverpool,West Ham United,away,2,2,1,no_recent_uefa,,,,
+2023-24,2024-04-27,Manchester United,Burnley,home,1,1,1,no_recent_uefa,,,,
+2023-24,2024-04-27,Newcastle United,Sheffield United,home,5,1,3,no_recent_uefa,,,,
+2023-24,2024-04-27,West Ham United,Liverpool,home,2,2,1,no_recent_uefa,,,,
+2023-24,2024-04-28,Arsenal,Tottenham Hotspur,away,3,2,3,no_recent_uefa,,,,
+2023-24,2024-04-28,Brighton & Hove Albion,AFC Bournemouth,away,0,3,0,no_recent_uefa,,,,
+2023-24,2024-04-28,Manchester City,Nottingham Forest,away,2,0,3,no_recent_uefa,,,,
+2023-24,2024-05-04,Arsenal,AFC Bournemouth,home,3,0,3,no_recent_uefa,,,,
+2023-24,2024-05-04,Manchester City,Wolverhampton Wanderers,home,5,1,3,no_recent_uefa,,,,
+2023-24,2024-05-04,Newcastle United,Burnley,away,4,1,3,no_recent_uefa,,,,
+2023-24,2024-05-05,Aston Villa,Brighton & Hove Albion,away,0,1,0,home_europe,2024-05-02,Conference League,Olympiakos Piraeus,3
+2023-24,2024-05-05,Brighton & Hove Albion,Aston Villa,home,1,0,3,no_recent_uefa,,,,
+2023-24,2024-05-05,Liverpool,Tottenham Hotspur,home,4,2,3,no_recent_uefa,,,,
+2023-24,2024-05-05,West Ham United,Chelsea,away,0,5,0,no_recent_uefa,,,,
+2023-24,2024-05-06,Manchester United,Crystal Palace,away,0,4,0,no_recent_uefa,,,,
+2023-24,2024-05-11,Brighton & Hove Albion,Newcastle United,away,1,1,1,no_recent_uefa,,,,
+2023-24,2024-05-11,Manchester City,Fulham,away,4,0,3,no_recent_uefa,,,,
+2023-24,2024-05-11,Newcastle United,Brighton & Hove Albion,home,1,1,1,no_recent_uefa,,,,
+2023-24,2024-05-11,West Ham United,Luton Town,home,3,1,3,no_recent_uefa,,,,
+2023-24,2024-05-12,Arsenal,Manchester United,away,1,0,3,no_recent_uefa,,,,
+2023-24,2024-05-12,Manchester United,Arsenal,home,0,1,0,no_recent_uefa,,,,
+2023-24,2024-05-13,Aston Villa,Liverpool,home,3,3,1,away_europe,2024-05-09,Conference League,Olympiakos Piraeus,4
+2023-24,2024-05-13,Liverpool,Aston Villa,away,3,3,1,no_recent_uefa,,,,
+2023-24,2024-05-14,Manchester City,Tottenham Hotspur,away,2,0,3,no_recent_uefa,,,,
+2023-24,2024-05-15,Brighton & Hove Albion,Chelsea,home,1,2,0,no_recent_uefa,,,,
+2023-24,2024-05-15,Manchester United,Newcastle United,home,3,2,3,no_recent_uefa,,,,
+2023-24,2024-05-15,Newcastle United,Manchester United,away,2,3,0,no_recent_uefa,,,,
+2023-24,2024-05-19,Arsenal,Everton,home,2,1,3,no_recent_uefa,,,,
+2023-24,2024-05-19,Aston Villa,Crystal Palace,away,0,5,0,no_recent_uefa,,,,
+2023-24,2024-05-19,Brighton & Hove Albion,Manchester United,home,0,2,0,no_recent_uefa,,,,
+2023-24,2024-05-19,Liverpool,Wolverhampton Wanderers,home,2,0,3,no_recent_uefa,,,,
+2023-24,2024-05-19,Manchester City,West Ham United,home,3,1,3,no_recent_uefa,,,,
+2023-24,2024-05-19,Manchester United,Brighton & Hove Albion,away,2,0,3,no_recent_uefa,,,,
+2023-24,2024-05-19,Newcastle United,Brentford,away,4,2,3,no_recent_uefa,,,,
+2023-24,2024-05-19,West Ham United,Manchester City,away,1,3,0,no_recent_uefa,,,,
+2024-25,2024-08-16,Manchester United,Fulham,home,1,0,3,no_recent_uefa,,,,
+2024-25,2024-08-17,Arsenal,Wolverhampton Wanderers,home,2,0,3,no_recent_uefa,,,,
+2024-25,2024-08-17,Aston Villa,West Ham United,away,2,1,3,no_recent_uefa,,,,
+2024-25,2024-08-17,Liverpool,Ipswich Town,away,2,0,3,no_recent_uefa,,,,
+2024-25,2024-08-18,Chelsea,Manchester City,home,0,2,0,no_recent_uefa,,,,
+2024-25,2024-08-18,Manchester City,Chelsea,away,2,0,3,no_recent_uefa,,,,
+2024-25,2024-08-19,Tottenham Hotspur,Leicester City,away,1,1,1,no_recent_uefa,,,,
+2024-25,2024-08-24,Arsenal,Aston Villa,away,2,0,3,no_recent_uefa,,,,
+2024-25,2024-08-24,Aston Villa,Arsenal,home,0,2,0,no_recent_uefa,,,,
+2024-25,2024-08-24,Manchester City,Ipswich Town,home,4,1,3,no_recent_uefa,,,,
+2024-25,2024-08-24,Manchester United,Brighton & Hove Albion,away,1,2,0,no_recent_uefa,,,,
+2024-25,2024-08-24,Tottenham Hotspur,Everton,home,4,0,3,no_recent_uefa,,,,
+2024-25,2024-08-25,Chelsea,Wolverhampton Wanderers,away,6,2,3,no_recent_uefa,,,,
+2024-25,2024-08-25,Liverpool,Brentford,home,2,0,3,no_recent_uefa,,,,
+2024-25,2024-08-31,Arsenal,Brighton & Hove Albion,home,1,1,1,no_recent_uefa,,,,
+2024-25,2024-08-31,Aston Villa,Leicester City,away,2,1,3,no_recent_uefa,,,,
+2024-25,2024-08-31,Manchester City,West Ham United,away,3,1,3,no_recent_uefa,,,,
+2024-25,2024-09-01,Chelsea,Crystal Palace,home,1,1,1,no_recent_uefa,,,,
+2024-25,2024-09-01,Liverpool,Manchester United,away,3,0,3,no_recent_uefa,,,,
+2024-25,2024-09-01,Manchester United,Liverpool,home,0,3,0,no_recent_uefa,,,,
+2024-25,2024-09-01,Tottenham Hotspur,Newcastle United,away,1,2,0,no_recent_uefa,,,,
+2024-25,2024-09-14,Aston Villa,Everton,home,3,2,3,no_recent_uefa,,,,
+2024-25,2024-09-14,Chelsea,AFC Bournemouth,away,1,0,3,no_recent_uefa,,,,
+2024-25,2024-09-14,Liverpool,Nottingham Forest,home,0,1,0,no_recent_uefa,,,,
+2024-25,2024-09-14,Manchester City,Brentford,home,2,1,3,no_recent_uefa,,,,
+2024-25,2024-09-14,Manchester United,Southampton,away,3,0,3,no_recent_uefa,,,,
+2024-25,2024-09-15,Arsenal,Tottenham Hotspur,away,1,0,3,no_recent_uefa,,,,
+2024-25,2024-09-15,Tottenham Hotspur,Arsenal,home,0,1,0,no_recent_uefa,,,,
+2024-25,2024-09-21,Aston Villa,Wolverhampton Wanderers,home,3,1,3,away_europe,2024-09-17,Champions League,BSC Young Boys,4
+2024-25,2024-09-21,Chelsea,West Ham United,away,3,0,3,no_recent_uefa,,,,
+2024-25,2024-09-21,Liverpool,AFC Bournemouth,home,3,0,3,away_europe,2024-09-17,Champions League,AC Milan,4
+2024-25,2024-09-21,Manchester United,Crystal Palace,away,0,0,1,no_recent_uefa,,,,
+2024-25,2024-09-21,Tottenham Hotspur,Brentford,home,3,1,3,no_recent_uefa,,,,
+2024-25,2024-09-22,Arsenal,Manchester City,away,2,2,1,away_europe,2024-09-19,Champions League,Atalanta BC,3
+2024-25,2024-09-22,Manchester City,Arsenal,home,2,2,1,home_europe,2024-09-18,Champions League,FC Internazionale Milano,4
+2024-25,2024-09-28,Arsenal,Leicester City,home,4,2,3,no_recent_uefa,,,,
+2024-25,2024-09-28,Chelsea,Brighton & Hove Albion,home,4,2,3,no_recent_uefa,,,,
+2024-25,2024-09-28,Liverpool,Wolverhampton Wanderers,away,2,1,3,no_recent_uefa,,,,
+2024-25,2024-09-28,Manchester City,Newcastle United,away,1,1,1,no_recent_uefa,,,,
+2024-25,2024-09-29,Aston Villa,Ipswich Town,away,2,2,1,no_recent_uefa,,,,
+2024-25,2024-09-29,Manchester United,Tottenham Hotspur,home,0,3,0,home_europe,2024-09-25,Europa League,FC Twente,4
+2024-25,2024-09-29,Tottenham Hotspur,Manchester United,away,3,0,3,home_europe,2024-09-26,Europa League,Qarabağ FK,3
+2024-25,2024-10-05,Arsenal,Southampton,home,3,1,3,home_europe,2024-10-01,Champions League,Paris Saint-Germain,4
+2024-25,2024-10-05,Liverpool,Crystal Palace,away,1,0,3,home_europe,2024-10-02,Champions League,Bologna FC 1909,3
+2024-25,2024-10-05,Manchester City,Fulham,home,3,2,3,away_europe,2024-10-01,Champions League,ŠK Slovan Bratislava,4
+2024-25,2024-10-06,Aston Villa,Manchester United,home,0,0,1,home_europe,2024-10-02,Champions League,FC Bayern München,4
+2024-25,2024-10-06,Chelsea,Nottingham Forest,home,1,1,1,home_europe,2024-10-03,Conference League,KAA Gent,3
+2024-25,2024-10-06,Manchester United,Aston Villa,away,0,0,1,away_europe,2024-10-03,Europa League,FC Porto,3
+2024-25,2024-10-06,Tottenham Hotspur,Brighton & Hove Albion,away,2,3,0,away_europe,2024-10-03,Europa League,Ferencvárosi TC,3
+2024-25,2024-10-19,Arsenal,AFC Bournemouth,away,0,2,0,no_recent_uefa,,,,
+2024-25,2024-10-19,Aston Villa,Fulham,away,3,1,3,no_recent_uefa,,,,
+2024-25,2024-10-19,Manchester United,Brentford,home,2,1,3,no_recent_uefa,,,,
+2024-25,2024-10-19,Tottenham Hotspur,West Ham United,home,4,1,3,no_recent_uefa,,,,
+2024-25,2024-10-20,Chelsea,Liverpool,away,1,2,0,no_recent_uefa,,,,
+2024-25,2024-10-20,Liverpool,Chelsea,home,2,1,3,no_recent_uefa,,,,
+2024-25,2024-10-20,Manchester City,Wolverhampton Wanderers,away,2,1,3,no_recent_uefa,,,,
+2024-25,2024-10-26,Aston Villa,AFC Bournemouth,home,1,1,1,home_europe,2024-10-22,Champions League,Bologna FC 1909,4
+2024-25,2024-10-26,Manchester City,Southampton,home,1,0,3,home_europe,2024-10-23,Champions League,AC Sparta Praha,3
+2024-25,2024-10-27,Arsenal,Liverpool,home,2,2,1,no_recent_uefa,,,,
+2024-25,2024-10-27,Chelsea,Newcastle United,home,2,1,3,away_europe,2024-10-24,Conference League,Panathinaikos,3
+2024-25,2024-10-27,Liverpool,Arsenal,away,2,2,1,away_europe,2024-10-23,Champions League,RB Leipzig,4
+2024-25,2024-10-27,Manchester United,West Ham United,away,1,2,0,away_europe,2024-10-24,Europa League,Fenerbahçe,3
+2024-25,2024-10-27,Tottenham Hotspur,Crystal Palace,away,0,1,0,home_europe,2024-10-24,Europa League,AZ Alkmaar,3
+2024-25,2024-11-02,Arsenal,Newcastle United,away,0,1,0,no_recent_uefa,,,,
+2024-25,2024-11-02,Liverpool,Brighton & Hove Albion,home,2,1,3,no_recent_uefa,,,,
+2024-25,2024-11-02,Manchester City,AFC Bournemouth,away,1,2,0,no_recent_uefa,,,,
+2024-25,2024-11-03,Aston Villa,Tottenham Hotspur,away,1,4,0,no_recent_uefa,,,,
+2024-25,2024-11-03,Chelsea,Manchester United,away,1,1,1,no_recent_uefa,,,,
+2024-25,2024-11-03,Manchester United,Chelsea,home,1,1,1,no_recent_uefa,,,,
+2024-25,2024-11-03,Tottenham Hotspur,Aston Villa,home,4,1,3,no_recent_uefa,,,,
+2024-25,2024-11-09,Aston Villa,Liverpool,away,0,2,0,away_europe,2024-11-06,Champions League,Club Brugge KV,3
+2024-25,2024-11-09,Liverpool,Aston Villa,home,2,0,3,home_europe,2024-11-05,Champions League,Bayer 04 Leverkusen,4
+2024-25,2024-11-09,Manchester City,Brighton & Hove Albion,away,1,2,0,away_europe,2024-11-05,Champions League,Sporting Clube de Portugal,4
+2024-25,2024-11-10,Arsenal,Chelsea,away,1,1,1,away_europe,2024-11-06,Champions League,FC Internazionale Milano,4
+2024-25,2024-11-10,Chelsea,Arsenal,home,1,1,1,home_europe,2024-11-07,Conference League,FC Noah,3
+2024-25,2024-11-10,Manchester United,Leicester City,home,3,0,3,home_europe,2024-11-07,Europa League,PAOK Saloniki,3
+2024-25,2024-11-10,Tottenham Hotspur,Ipswich Town,home,1,2,0,away_europe,2024-11-07,Europa League,Galatasaray,3
+2024-25,2024-11-23,Arsenal,Nottingham Forest,home,3,0,3,no_recent_uefa,,,,
+2024-25,2024-11-23,Aston Villa,Crystal Palace,home,2,2,1,no_recent_uefa,,,,
+2024-25,2024-11-23,Chelsea,Leicester City,away,2,1,3,no_recent_uefa,,,,
+2024-25,2024-11-23,Manchester City,Tottenham Hotspur,home,0,4,0,no_recent_uefa,,,,
+2024-25,2024-11-23,Tottenham Hotspur,Manchester City,away,4,0,3,no_recent_uefa,,,,
+2024-25,2024-11-24,Liverpool,Southampton,away,3,2,3,no_recent_uefa,,,,
+2024-25,2024-11-24,Manchester United,Ipswich Town,away,1,1,1,no_recent_uefa,,,,
+2024-25,2024-11-30,Arsenal,West Ham United,away,5,2,3,away_europe,2024-11-26,Champions League,Sporting Clube de Portugal,4
+2024-25,2024-12-01,Aston Villa,Chelsea,away,0,3,0,home_europe,2024-11-27,Champions League,Juventus,4
+2024-25,2024-12-01,Chelsea,Aston Villa,home,3,0,3,away_europe,2024-11-28,Conference League,1. FC Heidenheim 1846,3
+2024-25,2024-12-01,Liverpool,Manchester City,home,2,0,3,home_europe,2024-11-27,Champions League,Real Madrid CF,4
+2024-25,2024-12-01,Manchester City,Liverpool,away,0,2,0,no_recent_uefa,,,,
+2024-25,2024-12-01,Manchester United,Everton,home,4,0,3,home_europe,2024-11-28,Europa League,FK Bodø/Glimt,3
+2024-25,2024-12-01,Tottenham Hotspur,Fulham,home,1,1,1,home_europe,2024-11-28,Europa League,AS Roma,3
+2024-25,2024-12-04,Arsenal,Manchester United,home,2,0,3,no_recent_uefa,,,,
+2024-25,2024-12-04,Aston Villa,Brentford,home,3,1,3,no_recent_uefa,,,,
+2024-25,2024-12-04,Chelsea,Southampton,away,5,1,3,no_recent_uefa,,,,
+2024-25,2024-12-04,Liverpool,Newcastle United,away,3,3,1,no_recent_uefa,,,,
+2024-25,2024-12-04,Manchester City,Nottingham Forest,home,3,0,3,no_recent_uefa,,,,
+2024-25,2024-12-04,Manchester United,Arsenal,away,0,2,0,no_recent_uefa,,,,
+2024-25,2024-12-05,Tottenham Hotspur,AFC Bournemouth,away,0,1,0,no_recent_uefa,,,,
+2024-25,2024-12-07,Aston Villa,Southampton,home,1,0,3,no_recent_uefa,,,,
+2024-25,2024-12-07,Manchester City,Crystal Palace,away,2,2,1,no_recent_uefa,,,,
+2024-25,2024-12-07,Manchester United,Nottingham Forest,home,2,3,0,no_recent_uefa,,,,
+2024-25,2024-12-08,Arsenal,Fulham,away,1,1,1,no_recent_uefa,,,,
+2024-25,2024-12-08,Chelsea,Tottenham Hotspur,away,4,3,3,no_recent_uefa,,,,
+2024-25,2024-12-08,Tottenham Hotspur,Chelsea,home,3,4,0,no_recent_uefa,,,,
+2024-25,2024-12-14,Arsenal,Everton,home,0,0,1,home_europe,2024-12-11,Champions League,AS Monaco,3
+2024-25,2024-12-14,Aston Villa,Nottingham Forest,away,1,2,0,away_europe,2024-12-10,Champions League,RB Leipzig,4
+2024-25,2024-12-14,Liverpool,Fulham,home,2,2,1,away_europe,2024-12-10,Champions League,Girona,4
+2024-25,2024-12-15,Chelsea,Brentford,home,2,1,3,away_europe,2024-12-12,Conference League,FK Astana,3
+2024-25,2024-12-15,Manchester City,Manchester United,home,1,2,0,away_europe,2024-12-11,Champions League,Juventus,4
+2024-25,2024-12-15,Manchester United,Manchester City,away,2,1,3,away_europe,2024-12-12,Europa League,Viktoria Plzeň,3
+2024-25,2024-12-15,Tottenham Hotspur,Southampton,away,5,0,3,away_europe,2024-12-12,Europa League,Rangers,3
+2024-25,2024-12-21,Arsenal,Crystal Palace,away,5,1,3,no_recent_uefa,,,,
+2024-25,2024-12-21,Aston Villa,Manchester City,home,2,1,3,no_recent_uefa,,,,
+2024-25,2024-12-21,Manchester City,Aston Villa,away,1,2,0,no_recent_uefa,,,,
+2024-25,2024-12-22,Chelsea,Everton,away,0,0,1,home_europe,2024-12-19,Conference League,Shamrock Rovers,3
+2024-25,2024-12-22,Liverpool,Tottenham Hotspur,away,6,3,3,no_recent_uefa,,,,
+2024-25,2024-12-22,Manchester United,AFC Bournemouth,home,0,3,0,no_recent_uefa,,,,
+2024-25,2024-12-22,Tottenham Hotspur,Liverpool,home,3,6,0,no_recent_uefa,,,,
+2024-25,2024-12-26,Aston Villa,Newcastle United,away,0,3,0,no_recent_uefa,,,,
+2024-25,2024-12-26,Chelsea,Fulham,home,1,2,0,no_recent_uefa,,,,
+2024-25,2024-12-26,Liverpool,Leicester City,home,3,1,3,no_recent_uefa,,,,
+2024-25,2024-12-26,Manchester City,Everton,home,1,1,1,no_recent_uefa,,,,
+2024-25,2024-12-26,Manchester United,Wolverhampton Wanderers,away,0,2,0,no_recent_uefa,,,,
+2024-25,2024-12-26,Tottenham Hotspur,Nottingham Forest,away,0,1,0,no_recent_uefa,,,,
+2024-25,2024-12-27,Arsenal,Ipswich Town,home,1,0,3,no_recent_uefa,,,,
+2024-25,2024-12-29,Liverpool,West Ham United,away,5,0,3,no_recent_uefa,,,,
+2024-25,2024-12-29,Manchester City,Leicester City,away,2,0,3,no_recent_uefa,,,,
+2024-25,2024-12-29,Tottenham Hotspur,Wolverhampton Wanderers,home,2,2,1,no_recent_uefa,,,,
+2024-25,2024-12-30,Aston Villa,Brighton & Hove Albion,home,2,2,1,no_recent_uefa,,,,
+2024-25,2024-12-30,Chelsea,Ipswich Town,away,0,2,0,no_recent_uefa,,,,
+2024-25,2024-12-30,Manchester United,Newcastle United,home,0,2,0,no_recent_uefa,,,,
+2024-25,2025-01-01,Arsenal,Brentford,away,3,1,3,no_recent_uefa,,,,
+2024-25,2025-01-04,Arsenal,Brighton & Hove Albion,away,1,1,1,no_recent_uefa,,,,
+2024-25,2025-01-04,Aston Villa,Leicester City,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-01-04,Chelsea,Crystal Palace,away,1,1,1,no_recent_uefa,,,,
+2024-25,2025-01-04,Manchester City,West Ham United,home,4,1,3,no_recent_uefa,,,,
+2024-25,2025-01-04,Tottenham Hotspur,Newcastle United,home,1,2,0,no_recent_uefa,,,,
+2024-25,2025-01-05,Liverpool,Manchester United,home,2,2,1,no_recent_uefa,,,,
+2024-25,2025-01-05,Manchester United,Liverpool,away,2,2,1,no_recent_uefa,,,,
+2024-25,2025-01-14,Chelsea,AFC Bournemouth,home,2,2,1,no_recent_uefa,,,,
+2024-25,2025-01-14,Liverpool,Nottingham Forest,away,1,1,1,no_recent_uefa,,,,
+2024-25,2025-01-14,Manchester City,Brentford,away,2,2,1,no_recent_uefa,,,,
+2024-25,2025-01-15,Arsenal,Tottenham Hotspur,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-01-15,Aston Villa,Everton,away,1,0,3,no_recent_uefa,,,,
+2024-25,2025-01-15,Tottenham Hotspur,Arsenal,away,1,2,0,no_recent_uefa,,,,
+2024-25,2025-01-16,Manchester United,Southampton,home,3,1,3,no_recent_uefa,,,,
+2024-25,2025-01-18,Arsenal,Aston Villa,home,2,2,1,no_recent_uefa,,,,
+2024-25,2025-01-18,Aston Villa,Arsenal,away,2,2,1,no_recent_uefa,,,,
+2024-25,2025-01-18,Liverpool,Brentford,away,2,0,3,no_recent_uefa,,,,
+2024-25,2025-01-19,Manchester City,Ipswich Town,away,6,0,3,no_recent_uefa,,,,
+2024-25,2025-01-19,Manchester United,Brighton & Hove Albion,home,1,3,0,no_recent_uefa,,,,
+2024-25,2025-01-19,Tottenham Hotspur,Everton,away,2,3,0,no_recent_uefa,,,,
+2024-25,2025-01-20,Chelsea,Wolverhampton Wanderers,home,3,1,3,no_recent_uefa,,,,
+2024-25,2025-01-25,Arsenal,Wolverhampton Wanderers,away,1,0,3,home_europe,2025-01-22,Champions League,GNK Dinamo Zagreb,3
+2024-25,2025-01-25,Chelsea,Manchester City,away,1,3,0,no_recent_uefa,,,,
+2024-25,2025-01-25,Liverpool,Ipswich Town,home,4,1,3,home_europe,2025-01-21,Champions League,Lille OSC,4
+2024-25,2025-01-25,Manchester City,Chelsea,home,3,1,3,away_europe,2025-01-22,Champions League,Paris Saint-Germain,3
+2024-25,2025-01-26,Aston Villa,West Ham United,home,1,1,1,no_recent_uefa,,,,
+2024-25,2025-01-26,Manchester United,Fulham,away,1,0,3,home_europe,2025-01-23,Europa League,Rangers,3
+2024-25,2025-01-26,Tottenham Hotspur,Leicester City,home,1,2,0,away_europe,2025-01-23,Europa League,1899 Hoffenheim,3
+2024-25,2025-02-01,Aston Villa,Wolverhampton Wanderers,away,0,2,0,home_europe,2025-01-29,Champions League,Celtic,3
+2024-25,2025-02-01,Liverpool,AFC Bournemouth,away,2,0,3,away_europe,2025-01-29,Champions League,PSV,3
+2024-25,2025-02-02,Arsenal,Manchester City,home,5,1,3,away_europe,2025-01-29,Champions League,Girona,4
+2024-25,2025-02-02,Manchester City,Arsenal,away,1,5,0,home_europe,2025-01-29,Champions League,Club Brugge KV,4
+2024-25,2025-02-02,Manchester United,Crystal Palace,home,0,2,0,away_europe,2025-01-30,Europa League,FCSB,3
+2024-25,2025-02-02,Tottenham Hotspur,Brentford,away,2,0,3,home_europe,2025-01-30,Europa League,IF Elfsborg,3
+2024-25,2025-02-03,Chelsea,West Ham United,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-02-12,Liverpool,Everton,away,2,2,1,no_recent_uefa,,,,
+2024-25,2025-02-14,Chelsea,Brighton & Hove Albion,away,0,3,0,no_recent_uefa,,,,
+2024-25,2025-02-15,Arsenal,Leicester City,away,2,0,3,no_recent_uefa,,,,
+2024-25,2025-02-15,Aston Villa,Ipswich Town,home,1,1,1,no_recent_uefa,,,,
+2024-25,2025-02-15,Manchester City,Newcastle United,home,4,0,3,home_europe,2025-02-11,Champions League,Real Madrid CF,4
+2024-25,2025-02-16,Liverpool,Wolverhampton Wanderers,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-02-16,Manchester United,Tottenham Hotspur,away,0,1,0,no_recent_uefa,,,,
+2024-25,2025-02-16,Tottenham Hotspur,Manchester United,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-02-19,Aston Villa,Liverpool,home,2,2,1,no_recent_uefa,,,,
+2024-25,2025-02-19,Liverpool,Aston Villa,away,2,2,1,no_recent_uefa,,,,
+2024-25,2025-02-22,Arsenal,West Ham United,home,0,1,0,no_recent_uefa,,,,
+2024-25,2025-02-22,Aston Villa,Chelsea,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-02-22,Chelsea,Aston Villa,away,1,2,0,no_recent_uefa,,,,
+2024-25,2025-02-22,Manchester United,Everton,away,2,2,1,no_recent_uefa,,,,
+2024-25,2025-02-22,Tottenham Hotspur,Ipswich Town,away,4,1,3,no_recent_uefa,,,,
+2024-25,2025-02-23,Liverpool,Manchester City,away,2,0,3,no_recent_uefa,,,,
+2024-25,2025-02-23,Manchester City,Liverpool,home,0,2,0,away_europe,2025-02-19,Champions League,Real Madrid CF,4
+2024-25,2025-02-25,Aston Villa,Crystal Palace,away,1,4,0,no_recent_uefa,,,,
+2024-25,2025-02-25,Chelsea,Southampton,home,4,0,3,no_recent_uefa,,,,
+2024-25,2025-02-26,Arsenal,Nottingham Forest,away,0,0,1,no_recent_uefa,,,,
+2024-25,2025-02-26,Liverpool,Newcastle United,home,2,0,3,no_recent_uefa,,,,
+2024-25,2025-02-26,Manchester City,Tottenham Hotspur,away,1,0,3,no_recent_uefa,,,,
+2024-25,2025-02-26,Manchester United,Ipswich Town,home,3,2,3,no_recent_uefa,,,,
+2024-25,2025-02-26,Tottenham Hotspur,Manchester City,home,0,1,0,no_recent_uefa,,,,
+2024-25,2025-03-08,Aston Villa,Brentford,away,1,0,3,away_europe,2025-03-04,Champions League,Club Brugge KV,4
+2024-25,2025-03-08,Liverpool,Southampton,home,3,1,3,away_europe,2025-03-05,Champions League,Paris Saint-Germain,3
+2024-25,2025-03-08,Manchester City,Nottingham Forest,away,0,1,0,no_recent_uefa,,,,
+2024-25,2025-03-09,Arsenal,Manchester United,away,1,1,1,no_recent_uefa,,,,
+2024-25,2025-03-09,Chelsea,Leicester City,home,1,0,3,away_europe,2025-03-06,Conference League,FC København,3
+2024-25,2025-03-09,Manchester United,Arsenal,home,1,1,1,away_europe,2025-03-06,Europa League,Real Sociedad,3
+2024-25,2025-03-09,Tottenham Hotspur,AFC Bournemouth,home,2,2,1,away_europe,2025-03-06,Europa League,AZ Alkmaar,3
+2024-25,2025-03-15,Manchester City,Brighton & Hove Albion,home,2,2,1,no_recent_uefa,,,,
+2024-25,2025-03-16,Arsenal,Chelsea,home,1,0,3,home_europe,2025-03-12,Champions League,PSV,4
+2024-25,2025-03-16,Chelsea,Arsenal,away,0,1,0,home_europe,2025-03-13,Conference League,FC København,3
+2024-25,2025-03-16,Manchester United,Leicester City,away,3,0,3,home_europe,2025-03-13,Europa League,Real Sociedad,3
+2024-25,2025-03-16,Tottenham Hotspur,Fulham,away,0,2,0,home_europe,2025-03-13,Europa League,AZ Alkmaar,3
+2024-25,2025-04-01,Arsenal,Fulham,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-04-01,Manchester United,Nottingham Forest,away,0,1,0,no_recent_uefa,,,,
+2024-25,2025-04-02,Aston Villa,Brighton & Hove Albion,away,3,0,3,no_recent_uefa,,,,
+2024-25,2025-04-02,Liverpool,Everton,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-04-02,Manchester City,Leicester City,home,2,0,3,no_recent_uefa,,,,
+2024-25,2025-04-03,Chelsea,Tottenham Hotspur,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-04-03,Tottenham Hotspur,Chelsea,away,0,1,0,no_recent_uefa,,,,
+2024-25,2025-04-05,Arsenal,Everton,away,1,1,1,no_recent_uefa,,,,
+2024-25,2025-04-05,Aston Villa,Nottingham Forest,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-04-06,Chelsea,Brentford,away,0,0,1,no_recent_uefa,,,,
+2024-25,2025-04-06,Liverpool,Fulham,away,2,3,0,no_recent_uefa,,,,
+2024-25,2025-04-06,Manchester City,Manchester United,away,0,0,1,no_recent_uefa,,,,
+2024-25,2025-04-06,Manchester United,Manchester City,home,0,0,1,no_recent_uefa,,,,
+2024-25,2025-04-06,Tottenham Hotspur,Southampton,home,3,1,3,no_recent_uefa,,,,
+2024-25,2025-04-12,Arsenal,Brentford,home,1,1,1,home_europe,2025-04-08,Champions League,Real Madrid CF,4
+2024-25,2025-04-12,Aston Villa,Southampton,away,3,0,3,away_europe,2025-04-09,Champions League,Paris Saint-Germain,3
+2024-25,2025-04-12,Manchester City,Crystal Palace,home,5,2,3,no_recent_uefa,,,,
+2024-25,2025-04-13,Chelsea,Ipswich Town,home,2,2,1,away_europe,2025-04-10,Conference League,Legia Warszawa,3
+2024-25,2025-04-13,Liverpool,West Ham United,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-04-13,Manchester United,Newcastle United,away,1,4,0,away_europe,2025-04-10,Europa League,Olympique Lyonnais,3
+2024-25,2025-04-13,Tottenham Hotspur,Wolverhampton Wanderers,away,2,4,0,home_europe,2025-04-10,Europa League,Eintracht Frankfurt,3
+2024-25,2025-04-19,Aston Villa,Newcastle United,home,4,1,3,home_europe,2025-04-15,Champions League,Paris Saint-Germain,4
+2024-25,2025-04-19,Manchester City,Everton,away,2,0,3,no_recent_uefa,,,,
+2024-25,2025-04-20,Arsenal,Ipswich Town,away,4,0,3,away_europe,2025-04-16,Champions League,Real Madrid CF,4
+2024-25,2025-04-20,Chelsea,Fulham,away,2,1,3,home_europe,2025-04-17,Conference League,Legia Warszawa,3
+2024-25,2025-04-20,Liverpool,Leicester City,away,1,0,3,no_recent_uefa,,,,
+2024-25,2025-04-20,Manchester United,Wolverhampton Wanderers,home,0,1,0,home_europe,2025-04-17,Europa League,Olympique Lyonnais,3
+2024-25,2025-04-21,Tottenham Hotspur,Nottingham Forest,home,1,2,0,away_europe,2025-04-17,Europa League,Eintracht Frankfurt,4
+2024-25,2025-04-22,Aston Villa,Manchester City,away,1,2,0,no_recent_uefa,,,,
+2024-25,2025-04-22,Manchester City,Aston Villa,home,2,1,3,no_recent_uefa,,,,
+2024-25,2025-04-23,Arsenal,Crystal Palace,home,2,2,1,no_recent_uefa,,,,
+2024-25,2025-04-26,Chelsea,Everton,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-04-27,Liverpool,Tottenham Hotspur,home,5,1,3,no_recent_uefa,,,,
+2024-25,2025-04-27,Manchester United,AFC Bournemouth,away,1,1,1,no_recent_uefa,,,,
+2024-25,2025-04-27,Tottenham Hotspur,Liverpool,away,1,5,0,no_recent_uefa,,,,
+2024-25,2025-05-02,Manchester City,Wolverhampton Wanderers,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-05-03,Arsenal,AFC Bournemouth,home,1,2,0,home_europe,2025-04-29,Champions League,Paris Saint-Germain,4
+2024-25,2025-05-03,Aston Villa,Fulham,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-05-04,Chelsea,Liverpool,home,3,1,3,away_europe,2025-05-01,Conference League,Djurgårdens IF,3
+2024-25,2025-05-04,Liverpool,Chelsea,away,1,3,0,no_recent_uefa,,,,
+2024-25,2025-05-04,Manchester United,Brentford,away,3,4,0,away_europe,2025-05-01,Europa League,Athletic Club,3
+2024-25,2025-05-04,Tottenham Hotspur,West Ham United,away,1,1,1,home_europe,2025-05-01,Europa League,FK Bodø/Glimt,3
+2024-25,2025-05-10,Aston Villa,AFC Bournemouth,away,1,0,3,no_recent_uefa,,,,
+2024-25,2025-05-10,Manchester City,Southampton,away,0,0,1,no_recent_uefa,,,,
+2024-25,2025-05-11,Arsenal,Liverpool,away,2,2,1,away_europe,2025-05-07,Champions League,Paris Saint-Germain,4
+2024-25,2025-05-11,Chelsea,Newcastle United,away,0,2,0,home_europe,2025-05-08,Conference League,Djurgårdens IF,3
+2024-25,2025-05-11,Liverpool,Arsenal,home,2,2,1,no_recent_uefa,,,,
+2024-25,2025-05-11,Manchester United,West Ham United,home,0,2,0,home_europe,2025-05-08,Europa League,Athletic Club,3
+2024-25,2025-05-11,Tottenham Hotspur,Crystal Palace,home,0,2,0,away_europe,2025-05-08,Europa League,FK Bodø/Glimt,3
+2024-25,2025-05-16,Aston Villa,Tottenham Hotspur,home,2,0,3,no_recent_uefa,,,,
+2024-25,2025-05-16,Chelsea,Manchester United,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-05-16,Manchester United,Chelsea,away,0,1,0,no_recent_uefa,,,,
+2024-25,2025-05-16,Tottenham Hotspur,Aston Villa,away,0,2,0,no_recent_uefa,,,,
+2024-25,2025-05-18,Arsenal,Newcastle United,home,1,0,3,no_recent_uefa,,,,
+2024-25,2025-05-19,Liverpool,Brighton & Hove Albion,away,2,3,0,no_recent_uefa,,,,
+2024-25,2025-05-20,Manchester City,AFC Bournemouth,home,3,1,3,no_recent_uefa,,,,
+2024-25,2025-05-25,Arsenal,Southampton,away,2,1,3,no_recent_uefa,,,,
+2024-25,2025-05-25,Aston Villa,Manchester United,away,0,2,0,no_recent_uefa,,,,
+2024-25,2025-05-25,Chelsea,Nottingham Forest,away,1,0,3,no_recent_uefa,,,,
+2024-25,2025-05-25,Liverpool,Crystal Palace,home,1,1,1,no_recent_uefa,,,,
+2024-25,2025-05-25,Manchester City,Fulham,away,2,0,3,no_recent_uefa,,,,
+2024-25,2025-05-25,Manchester United,Aston Villa,home,2,0,3,other_uefa,2025-05-21,Europa League,Tottenham Hotspur,4
+2024-25,2025-05-25,Tottenham Hotspur,Brighton & Hove Albion,home,1,4,0,other_uefa,2025-05-21,Europa League,Manchester United,4
