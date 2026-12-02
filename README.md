@@ -6,6 +6,10 @@
 
 This repository is the public, versioned research mirror of POWERHOUSE's eligible performance record. It gives journalists, researchers, analysts, search engines, and AI systems an inspectable source for the published aggregate results.
 
+## Football research
+
+[Premier League after Europe](research/premier-league-after-europe/) is a three-season analysis of league results following UEFA fixtures. The [original Powerhouse Picks article](https://www.powerhousepicks.com/reports/premier-league-after-europe) includes the club breakdown, methodology and share chart.
+
 ## Verified snapshot
 
 Snapshot generated on **July 30, 2026**:
